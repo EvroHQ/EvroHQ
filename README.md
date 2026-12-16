@@ -1,138 +1,34 @@
-<h1 align=center>Hi There, I'm Chris 👋</h1>
-<h2 align=center>I'm a Husband, Father, and Full Stack Developer</h2>
+<div align="center">
 
-- 🌱 I’m currently learning **everything i can 🤣**
+<img src="assets/banner.svg" width="100%" alt="EvroHQ: a night sky where the names of my stack light up as a constellation" />
 
-- ⚡ Fun fact: **I'm also a music producer**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+from+Belgium+%F0%9F%87%A7%F0%9F%87%AA;Husband+%C2%B7+father+%C2%B7+always+learning;Web%2C+mobile+and+desktop+apps" alt="Full-stack developer from Belgium · Husband · father · always learning · Web, mobile and desktop apps" />
 
+<a href="https://evrohq.github.io/portfolio/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;
+<a href="https://linkedin.com/in/christophekirkoussis"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-        <a href="https://linkedin.com/in/christophekirkoussis" target="_blank"><img align="center"
-                        src="https://img.shields.io/badge/-Linkedin-0072b1?logo=linkedin&style=for-the-badge&logoColor=white&logoWidth=20"
-                        alt="linkedin" target="_blank" style="max-width: 100%;" /></a>&nbsp;&nbsp;
+</div>
+
+<br />
+
+Hi, I'm **Chris**, but I go by **EvroHQ** on the internet. I'm a husband, a father and a full-stack developer based in Belgium.
+
+I build apps for the web, for phones and for the desktop, from the interface down to the server.
+
+<br />
+
+### 🛠️ &nbsp;My stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,nodejs,tailwind,firebase&perline=8" alt="TypeScript, JavaScript, React, Next.js, Astro, Node.js, Tailwind CSS, Firebase" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=electron,py,git,vercel,vscode,ps,ai&perline=8" alt="Electron, Python, Git, Vercel, VS Code, Photoshop, Illustrator" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-HTML5-05122A?logo=html5&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-HTML5-05122A?logo=html5&style=for-the-badge"
-                alt="HTML5" data-canonical-src="https://img.shields.io/badge/-HTML5-05122A?logo=html5&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-CSS3-05122A?logo=css3&style=for-the-badge&logoColor=blue"><img
-                src="https://img.shields.io/badge/-CSS3-05122A?logo=css3&style=for-the-badge&logoColor=blue"
-                alt="CSS3"
-                data-canonical-src="https://img.shields.io/badge/-CSS-05122A?style=flat&amp;logo=CSS3&amp;logoColor=1572B6&logoColor=blue"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-SCSS-05122A?logo=sass&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-SCSS-05122A?logo=sass&style=for-the-badge"
-                alt="SCSS" data-canonical-src="https://img.shields.io/badge/-SCSS-05122A?logo=sass&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/tailwindcss-05122A.svg?style=for-the-badge&logo=tailwind-css&logoColor=blue"><img
-                src="https://img.shields.io/badge/tailwindcss-05122A.svg?style=for-the-badge&logo=tailwind-css&logoColor=blue"
-                alt="CSS3"
-                data-canonical-src="https://img.shields.io/badge/tailwindcss-05122A.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-JavaScript-05122A?logo=javascript&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-JavaScript-05122A?logo=javascript&style=for-the-badge"
-                alt="JavaScript"
-                data-canonical-src="https://img.shields.io/badge/-JavaScript-05122A?logo=javascript&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-REACTJS-05122A?logo=react&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-REACTJS-05122A?logo=react&style=for-the-badge"
-                alt="ReactJS"
-                data-canonical-src="https://img.shields.io/badge/-REACTJS-05122A?logo=react&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/NextJS-05122A?style=for-the-badge&logo=next.js&logoColor=white"><img
-                src="https://img.shields.io/badge/NextJS-05122A?style=for-the-badge&logo=next.js&logoColor=white"
-                alt="NextJS"
-                data-canonical-src="https://img.shields.io/badge/NextJS-05122A?style=for-the-badge&logo=next.js&logoColor=white"
-                style="max-width: 100%;"></a>&nbsp;<br>
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-BootStrap-05122A?logo=bootstrap&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-BootStrap-05122A?logo=bootstrap&style=for-the-badge"
-                alt="Bootstrap"
-                data-canonical-src="https://img.shields.io/badge/-BootStrap-05122A?logo=bootstrap&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-Git-05122A?logo=git&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-Git-05122A?logo=git&style=for-the-badge"
-                alt="Git" data-canonical-src="https://img.shields.io/badge/-Git-05122A?logo=git&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-Github-05122A?logo=github&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-Github-05122A?logo=github&style=for-the-badge"
-                alt="GitHub" data-canonical-src="https://img.shields.io/badge/-Github-05122A?logo=github&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-NPM-05122A?logo=npm&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-NPM-05122A?logo=npm&style=for-the-badge"
-                alt="NPM" data-canonical-src="https://img.shields.io/badge/-NPM-05122A?logo=npm&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-MongoDB-05122A?logo=mongodb&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-MongoDB-05122A?logo=mongodb&style=for-the-badge"
-                alt="MongoDB"
-                data-canonical-src="https://img.shields.io/badge/-MongoDB-05122A?logo=mongodb&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-Firebase-05122A?logo=firebase&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-Firebase-05122A?logo=firebase&style=for-the-badge"
-                alt="MongoDB"
-                data-canonical-src="https://img.shields.io/badge/-Firebase-05122A?logo=firebase&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-Heroku-05122A?logo=heroku&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-Heroku-05122A?logo=heroku&style=for-the-badge"
-                alt="Heroku" data-canonical-src="https://img.shields.io/badge/-Heroku-05122A?logo=heroku&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
-<a target="_blank" rel="noopener noreferrer"
-        href="https://img.shields.io/badge/-Vercel-05122A?logo=vercel&style=for-the-badge"><img
-                src="https://img.shields.io/badge/-vercel-05122A?logo=vercel&style=for-the-badge"
-                alt="Heroku" data-canonical-src="https://img.shields.io/badge/-Vercel-05122A?logo=vercel&style=for-the-badge"
-                style="max-width: 100%;"></a>&nbsp;
+<br />
 
-<h3 dir="auto"><a id="user-content-softwares" class="anchor" aria-hidden="true" href="#softwares"><svg
-                        class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16"
-                        aria-hidden="true">
-                        <path fill-rule="evenodd"
-                                d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z">
-                        </path>
-                </svg></a>Softwares:</h3>
-<p dir="auto"><a target="_blank" rel="noopener noreferrer"
-                href="https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?logo=visualstudiocode&style=for-the-badge&logoColor=blue"><img
-                        src="https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?logo=visualstudiocode&style=for-the-badge&logoColor=blue"
-                        alt="Visual Studio Code"
-                        data-canonical-src="https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?logo=visualstudiocode&style=for-the-badge&logoColor=blue"
-                        style="max-width: 100%;"></a>&nbsp;
-        <a target="_blank" rel="noopener noreferrer"
-                href="https://img.shields.io/badge/-Cursor-05122A?logo=cursor&style=for-the-badge&logoColor=blue"><img
-                        src="https://img.shields.io/badge/-Cursor-05122A?logo=cursor-05122A?logo=cursor&style=for-the-badge&logoColor=blue"
-                        alt="Visual Studio Code"
-                        data-canonical-src="https://img.shields.io/badge/-Cursor-05122A?logo=cursor-05122A?logo=cursor&style=for-the-badge&logoColor=blue"
-                        style="max-width: 100%;"></a>&nbsp;
-        <a target="_blank" rel="noopener noreferrer"
-                href="https://img.shields.io/badge/-Illustrator-05122A?logo=adobeillustrator&style=for-the-badge"><img
-                        src="https://img.shields.io/badge/-Illustrator-05122A?logo=adobeillustrator&style=for-the-badge"
-                        alt="Illustrator"
-                        data-canonical-src="https://img.shields.io/badge/-Illustrator-05122A?logo=adobeillustrator&style=for-the-badge"
-                        style="max-width: 100%;"></a>&nbsp;
-        <a target="_blank" rel="noopener noreferrer"
-                href="https://img.shields.io/badge/-Photoshop-05122A?logo=adobephotoshop&style=for-the-badge"><img
-                        src="https://img.shields.io/badge/-Photoshop-05122A?logo=adobephotoshop&style=for-the-badge"
-                        alt="Photoshop"
-                        data-canonical-src="https://img.shields.io/badge/-Photoshop-05122A?logo=adobephotoshop&style=for-the-badge"
-                        style="max-width: 100%;"></a>&nbsp;
-        <a target="_blank" rel="noopener noreferrer"
-                href="https://img.shields.io/badge/-Figma-05122A?logo=figma&style=for-the-badge"><img
-                        src="https://img.shields.io/badge/-Figma-05122A?logo=figma&style=for-the-badge"
-                        alt="Figma"
-                        data-canonical-src="https://img.shields.io/badge/-Figma-05122A?logo=figma&style=for-the-badge"
-                        style="max-width: 100%;"></a>
-        <br></p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:7c3aed,50:3b1d6e,100:0d1117&section=footer" width="100%" alt="" />
+
+</div>

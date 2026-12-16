@@ -1,0 +1,925 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="EvroHQ, full-stack developer: particles gather into the name, then burst and gather again">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1d1036"/><stop offset=".6" stop-color="#0d0a18"/><stop offset="1" stop-color="#07060c"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.p{opacity:0;fill:var(--c);animation:fly 9s cubic-bezier(.16,.84,.3,1) infinite,lit 9s linear infinite}
+@keyframes fly{
+0%{opacity:0;transform:translate(var(--x),var(--y)) scale(.2)}
+6%{opacity:.55}
+30%{opacity:1;transform:translate(0,0) scale(1)}
+80%{opacity:1;transform:translate(0,0) scale(1)}
+88%{opacity:.9;transform:translate(0,0) scale(1.35)}
+100%{opacity:0;transform:translate(var(--u),var(--v)) scale(.2)}}
+@keyframes lit{0%,100%{fill:var(--c)}3%{fill:#ffffff}7%{fill:var(--c)}}
+.h{animation:halo 9s ease-in-out infinite}
+@keyframes halo{0%,22%{opacity:0}35%,80%{opacity:1}92%,100%{opacity:0}}
+.t{font-family:'Segoe UI', Inter, Helvetica, Arial, sans-serif;font-weight:600;font-size:18px;letter-spacing:7px;fill:#c4b5fd;animation:halo 9s ease-in-out infinite}
+.s{fill:#fff;animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.7}to{opacity:.1}}
+@media (prefers-reduced-motion:reduce){.p,.h,.t{animation:none;opacity:1}.s{animation:none}}
+</style>
+<rect width="1200" height="400" rx="14" fill="url(#bg)"/>
+<circle class="s" cx="389" cy="60" r="1.2" style="animation-delay:-0.1s"/>
+<circle class="s" cx="986" cy="38" r="1.2" style="animation-delay:-0.2s"/>
+<circle class="s" cx="609" cy="15" r="0.9" style="animation-delay:-1.3s"/>
+<circle class="s" cx="289" cy="220" r="0.6" style="animation-delay:-2.5s"/>
+<circle class="s" cx="149" cy="89" r="1.2" style="animation-delay:-1.7s"/>
+<circle class="s" cx="74" cy="234" r="0.6" style="animation-delay:-2.9s"/>
+<circle class="s" cx="56" cy="343" r="0.9" style="animation-delay:-1.3s"/>
+<circle class="s" cx="649" cy="228" r="1.2" style="animation-delay:-2.4s"/>
+<circle class="s" cx="217" cy="233" r="1.2" style="animation-delay:-0.6s"/>
+<circle class="s" cx="117" cy="285" r="1.2" style="animation-delay:-0.2s"/>
+<circle class="s" cx="247" cy="272" r="0.9" style="animation-delay:-2.3s"/>
+<circle class="s" cx="559" cy="369" r="0.9" style="animation-delay:-0.9s"/>
+<circle class="s" cx="953" cy="280" r="0.6" style="animation-delay:-0.2s"/>
+<circle class="s" cx="360" cy="198" r="0.9" style="animation-delay:-2.2s"/>
+<circle class="s" cx="346" cy="392" r="0.6" style="animation-delay:-1.5s"/>
+<circle class="s" cx="198" cy="137" r="0.9" style="animation-delay:-1.3s"/>
+<circle class="s" cx="1154" cy="31" r="1.2" style="animation-delay:-1.7s"/>
+<circle class="s" cx="1051" cy="125" r="1.2" style="animation-delay:-1.1s"/>
+<circle class="s" cx="596" cy="319" r="0.6" style="animation-delay:-2.5s"/>
+<circle class="s" cx="1134" cy="190" r="1.2" style="animation-delay:-0.2s"/>
+<circle class="s" cx="877" cy="124" r="1.2" style="animation-delay:-3.0s"/>
+<circle class="s" cx="986" cy="114" r="0.9" style="animation-delay:-2.7s"/>
+<circle class="s" cx="416" cy="376" r="0.9" style="animation-delay:-0.5s"/>
+<circle class="s" cx="141" cy="24" r="0.9" style="animation-delay:-0.4s"/>
+<circle class="s" cx="297" cy="156" r="0.9" style="animation-delay:-0.2s"/>
+<circle class="s" cx="539" cy="220" r="0.6" style="animation-delay:-2.5s"/>
+<circle class="s" cx="1037" cy="111" r="0.9" style="animation-delay:-3.0s"/>
+<circle class="s" cx="819" cy="152" r="0.6" style="animation-delay:-0.5s"/>
+<circle class="s" cx="211" cy="93" r="0.6" style="animation-delay:-0.0s"/>
+<circle class="s" cx="997" cy="73" r="0.9" style="animation-delay:-0.0s"/>
+<circle class="s" cx="503" cy="148" r="1.2" style="animation-delay:-1.0s"/>
+<circle class="s" cx="151" cy="344" r="1.2" style="animation-delay:-2.0s"/>
+<circle class="s" cx="888" cy="183" r="1.2" style="animation-delay:-2.4s"/>
+<circle class="s" cx="471" cy="160" r="0.6" style="animation-delay:-1.4s"/>
+<circle class="s" cx="481" cy="76" r="0.6" style="animation-delay:-1.3s"/>
+<circle class="s" cx="132" cy="240" r="0.6" style="animation-delay:-0.0s"/>
+<circle class="s" cx="182" cy="41" r="0.9" style="animation-delay:-1.8s"/>
+<circle class="s" cx="84" cy="83" r="0.9" style="animation-delay:-0.4s"/>
+<circle class="s" cx="303" cy="139" r="0.9" style="animation-delay:-1.4s"/>
+<circle class="s" cx="138" cy="195" r="0.9" style="animation-delay:-1.4s"/>
+<circle class="s" cx="374" cy="58" r="1.2" style="animation-delay:-1.0s"/>
+<circle class="s" cx="318" cy="332" r="0.6" style="animation-delay:-1.5s"/>
+<circle class="s" cx="246" cy="381" r="0.9" style="animation-delay:-0.4s"/>
+<circle class="s" cx="652" cy="11" r="1.2" style="animation-delay:-0.9s"/>
+<circle class="s" cx="772" cy="36" r="0.9" style="animation-delay:-1.6s"/>
+<circle class="s" cx="1090" cy="142" r="0.6" style="animation-delay:-1.6s"/>
+<circle class="s" cx="935" cy="132" r="0.6" style="animation-delay:-1.8s"/>
+<circle class="s" cx="946" cy="303" r="0.6" style="animation-delay:-2.4s"/>
+<circle class="s" cx="982" cy="296" r="0.6" style="animation-delay:-0.6s"/>
+<circle class="s" cx="591" cy="292" r="0.6" style="animation-delay:-2.4s"/>
+<circle class="s" cx="567" cy="77" r="1.2" style="animation-delay:-2.9s"/>
+<circle class="s" cx="537" cy="375" r="0.9" style="animation-delay:-2.9s"/>
+<circle class="s" cx="438" cy="88" r="0.6" style="animation-delay:-1.4s"/>
+<circle class="s" cx="405" cy="193" r="1.2" style="animation-delay:-2.5s"/>
+<circle class="s" cx="575" cy="261" r="1.2" style="animation-delay:-0.3s"/>
+<circle class="s" cx="793" cy="364" r="1.2" style="animation-delay:-2.3s"/>
+<circle class="s" cx="574" cy="71" r="1.2" style="animation-delay:-1.0s"/>
+<circle class="s" cx="961" cy="389" r="0.9" style="animation-delay:-1.4s"/>
+<circle class="s" cx="892" cy="34" r="0.6" style="animation-delay:-0.5s"/>
+<circle class="s" cx="152" cy="60" r="0.9" style="animation-delay:-2.4s"/>
+<circle class="s" cx="175" cy="331" r="0.9" style="animation-delay:-2.0s"/>
+<circle class="s" cx="420" cy="219" r="0.6" style="animation-delay:-0.1s"/>
+<circle class="s" cx="959" cy="291" r="0.6" style="animation-delay:-1.6s"/>
+<circle class="s" cx="1120" cy="174" r="0.6" style="animation-delay:-2.5s"/>
+<circle class="s" cx="253" cy="101" r="0.9" style="animation-delay:-1.5s"/>
+<circle class="s" cx="916" cy="130" r="1.2" style="animation-delay:-1.3s"/>
+<circle class="s" cx="157" cy="364" r="0.9" style="animation-delay:-2.7s"/>
+<circle class="s" cx="795" cy="326" r="1.2" style="animation-delay:-1.3s"/>
+<circle class="s" cx="1101" cy="201" r="1.2" style="animation-delay:-0.5s"/>
+<circle class="s" cx="613" cy="349" r="0.6" style="animation-delay:-1.8s"/>
+<ellipse class="h" cx="608" cy="168" rx="440" ry="150" fill="url(#halo)"/>
+<circle class="p" cx="872" cy="96" r="2.7" style="--c:#cea9fd;--x:73px;--y:-242px;--u:177px;--v:-62px;transform-origin:872px 96px;animation-delay:0.47s,4.23s"/>
+<circle class="p" cx="880" cy="96" r="2.7" style="--c:#cfaafd;--x:-253px;--y:-307px;--u:269px;--v:-15px;transform-origin:880px 96px;animation-delay:0.47s,4.25s"/>
+<circle class="p" cx="888" cy="96" r="2.7" style="--c:#d0abfd;--x:144px;--y:204px;--u:154px;--v:-66px;transform-origin:888px 96px;animation-delay:0.90s,4.26s"/>
+<circle class="p" cx="896" cy="96" r="2.7" style="--c:#d1acfd;--x:482px;--y:112px;--u:371px;--v:-87px;transform-origin:896px 96px;animation-delay:0.59s,4.28s"/>
+<circle class="p" cx="260" cy="104" r="2.7" style="--c:#8b5cf6;--x:-734px;--y:-21px;--u:-278px;--v:-31px;transform-origin:260px 104px;animation-delay:0.44s,2.98s"/>
+<circle class="p" cx="268" cy="104" r="2.7" style="--c:#8c5ef6;--x:707px;--y:-189px;--u:-372px;--v:-50px;transform-origin:268px 104px;animation-delay:0.22s,2.99s"/>
+<circle class="p" cx="276" cy="104" r="2.7" style="--c:#8d5ef6;--x:-405px;--y:179px;--u:-301px;--v:-63px;transform-origin:276px 104px;animation-delay:0.17s,3.01s"/>
+<circle class="p" cx="284" cy="104" r="2.7" style="--c:#8e60f6;--x:519px;--y:276px;--u:-347px;--v:-60px;transform-origin:284px 104px;animation-delay:0.15s,3.03s"/>
+<circle class="p" cx="292" cy="104" r="2.7" style="--c:#8f60f6;--x:381px;--y:245px;--u:-345px;--v:-14px;transform-origin:292px 104px;animation-delay:0.11s,3.04s"/>
+<circle class="p" cx="300" cy="104" r="2.7" style="--c:#9062f6;--x:-236px;--y:-229px;--u:-264px;--v:-52px;transform-origin:300px 104px;animation-delay:0.24s,3.06s"/>
+<circle class="p" cx="308" cy="104" r="2.7" style="--c:#9162f7;--x:-261px;--y:181px;--u:-236px;--v:-37px;transform-origin:308px 104px;animation-delay:0.39s,3.08s"/>
+<circle class="p" cx="316" cy="104" r="2.7" style="--c:#9264f7;--x:-454px;--y:222px;--u:-169px;--v:-63px;transform-origin:316px 104px;animation-delay:0.50s,3.09s"/>
+<circle class="p" cx="324" cy="104" r="2.7" style="--c:#9264f7;--x:103px;--y:417px;--u:-175px;--v:8px;transform-origin:324px 104px;animation-delay:0.14s,3.11s"/>
+<circle class="p" cx="332" cy="104" r="2.7" style="--c:#9366f7;--x:27px;--y:-407px;--u:-321px;--v:-19px;transform-origin:332px 104px;animation-delay:0.26s,3.13s"/>
+<circle class="p" cx="676" cy="104" r="2.7" style="--c:#b990fb;--x:-591px;--y:-76px;--u:175px;--v:-142px;transform-origin:676px 104px;animation-delay:0.70s,3.83s"/>
+<circle class="p" cx="684" cy="104" r="2.7" style="--c:#ba92fb;--x:315px;--y:389px;--u:118px;--v:-125px;transform-origin:684px 104px;animation-delay:0.43s,3.85s"/>
+<circle class="p" cx="692" cy="104" r="2.7" style="--c:#bb92fb;--x:-372px;--y:-165px;--u:132px;--v:-125px;transform-origin:692px 104px;animation-delay:0.81s,3.86s"/>
+<circle class="p" cx="700" cy="104" r="2.7" style="--c:#bc94fb;--x:-681px;--y:213px;--u:201px;--v:-99px;transform-origin:700px 104px;animation-delay:0.78s,3.88s"/>
+<circle class="p" cx="708" cy="104" r="2.7" style="--c:#bc94fb;--x:486px;--y:-52px;--u:189px;--v:-59px;transform-origin:708px 104px;animation-delay:0.59s,3.89s"/>
+<circle class="p" cx="764" cy="104" r="2.7" style="--c:#c39cfc;--x:158px;--y:305px;--u:260px;--v:-56px;transform-origin:764px 104px;animation-delay:0.86s,4.01s"/>
+<circle class="p" cx="772" cy="104" r="2.7" style="--c:#c39cfc;--x:378px;--y:49px;--u:282px;--v:-65px;transform-origin:772px 104px;animation-delay:0.49s,4.03s"/>
+<circle class="p" cx="780" cy="104" r="2.7" style="--c:#c49efc;--x:-633px;--y:120px;--u:290px;--v:-69px;transform-origin:780px 104px;animation-delay:0.82s,4.04s"/>
+<circle class="p" cx="788" cy="104" r="2.7" style="--c:#c59efc;--x:506px;--y:-53px;--u:159px;--v:-69px;transform-origin:788px 104px;animation-delay:0.82s,4.06s"/>
+<circle class="p" cx="796" cy="104" r="2.7" style="--c:#c6a0fc;--x:-59px;--y:-241px;--u:396px;--v:-58px;transform-origin:796px 104px;animation-delay:0.39s,4.07s"/>
+<circle class="p" cx="852" cy="104" r="2.7" style="--c:#cca6fd;--x:-541px;--y:-299px;--u:200px;--v:-30px;transform-origin:852px 104px;animation-delay:0.61s,4.19s"/>
+<circle class="p" cx="860" cy="104" r="2.7" style="--c:#cda8fd;--x:-807px;--y:-17px;--u:290px;--v:-85px;transform-origin:860px 104px;animation-delay:0.52s,4.21s"/>
+<circle class="p" cx="868" cy="104" r="2.7" style="--c:#cea8fd;--x:-46px;--y:208px;--u:207px;--v:1px;transform-origin:868px 104px;animation-delay:0.60s,4.22s"/>
+<circle class="p" cx="876" cy="104" r="2.7" style="--c:#cfaafd;--x:750px;--y:91px;--u:162px;--v:-44px;transform-origin:876px 104px;animation-delay:0.48s,4.24s"/>
+<circle class="p" cx="884" cy="104" r="2.7" style="--c:#d0aafd;--x:-121px;--y:362px;--u:217px;--v:-64px;transform-origin:884px 104px;animation-delay:0.85s,4.25s"/>
+<circle class="p" cx="892" cy="104" r="2.7" style="--c:#d1acfd;--x:395px;--y:276px;--u:213px;--v:-26px;transform-origin:892px 104px;animation-delay:0.49s,4.27s"/>
+<circle class="p" cx="900" cy="104" r="2.7" style="--c:#d1acfd;--x:729px;--y:-109px;--u:205px;--v:-4px;transform-origin:900px 104px;animation-delay:0.76s,4.29s"/>
+<circle class="p" cx="908" cy="104" r="2.7" style="--c:#d2aefd;--x:63px;--y:-382px;--u:236px;--v:-28px;transform-origin:908px 104px;animation-delay:0.54s,4.30s"/>
+<circle class="p" cx="916" cy="104" r="2.7" style="--c:#d3aefe;--x:315px;--y:-341px;--u:252px;--v:-21px;transform-origin:916px 104px;animation-delay:0.72s,4.32s"/>
+<circle class="p" cx="256" cy="112" r="2.7" style="--c:#8b5cf6;--x:600px;--y:-210px;--u:-248px;--v:-69px;transform-origin:256px 112px;animation-delay:0.34s,2.97s"/>
+<circle class="p" cx="264" cy="112" r="2.7" style="--c:#8c5df6;--x:206px;--y:-364px;--u:-353px;--v:-75px;transform-origin:264px 112px;animation-delay:0.03s,2.99s"/>
+<circle class="p" cx="272" cy="112" r="2.7" style="--c:#8d5ef6;--x:-522px;--y:-335px;--u:-231px;--v:-62px;transform-origin:272px 112px;animation-delay:0.02s,3.00s"/>
+<circle class="p" cx="280" cy="112" r="2.7" style="--c:#8e5ff6;--x:-478px;--y:-53px;--u:-204px;--v:-58px;transform-origin:280px 112px;animation-delay:0.48s,3.02s"/>
+<circle class="p" cx="288" cy="112" r="2.7" style="--c:#8e60f6;--x:337px;--y:-138px;--u:-243px;--v:-34px;transform-origin:288px 112px;animation-delay:0.43s,3.04s"/>
+<circle class="p" cx="296" cy="112" r="2.7" style="--c:#8f61f6;--x:274px;--y:-219px;--u:-338px;--v:-28px;transform-origin:296px 112px;animation-delay:0.26s,3.05s"/>
+<circle class="p" cx="304" cy="112" r="2.7" style="--c:#9062f7;--x:234px;--y:-188px;--u:-370px;--v:-82px;transform-origin:304px 112px;animation-delay:0.35s,3.07s"/>
+<circle class="p" cx="312" cy="112" r="2.7" style="--c:#9163f7;--x:206px;--y:336px;--u:-204px;--v:-13px;transform-origin:312px 112px;animation-delay:0.35s,3.08s"/>
+<circle class="p" cx="320" cy="112" r="2.7" style="--c:#9264f7;--x:396px;--y:242px;--u:-214px;--v:-66px;transform-origin:320px 112px;animation-delay:0.15s,3.10s"/>
+<circle class="p" cx="328" cy="112" r="2.7" style="--c:#9365f7;--x:-690px;--y:25px;--u:-207px;--v:-7px;transform-origin:328px 112px;animation-delay:0.55s,3.12s"/>
+<circle class="p" cx="336" cy="112" r="2.7" style="--c:#9466f7;--x:-493px;--y:-86px;--u:-159px;--v:-40px;transform-origin:336px 112px;animation-delay:0.10s,3.13s"/>
+<circle class="p" cx="680" cy="112" r="2.7" style="--c:#b991fb;--x:-817px;--y:-19px;--u:290px;--v:-129px;transform-origin:680px 112px;animation-delay:0.77s,3.84s"/>
+<circle class="p" cx="688" cy="112" r="2.7" style="--c:#ba92fb;--x:374px;--y:104px;--u:243px;--v:-139px;transform-origin:688px 112px;animation-delay:0.61s,3.85s"/>
+<circle class="p" cx="696" cy="112" r="2.7" style="--c:#bb93fb;--x:-340px;--y:-204px;--u:130px;--v:-63px;transform-origin:696px 112px;animation-delay:0.75s,3.87s"/>
+<circle class="p" cx="704" cy="112" r="2.7" style="--c:#bc94fb;--x:-354px;--y:153px;--u:332px;--v:-137px;transform-origin:704px 112px;animation-delay:0.68s,3.89s"/>
+<circle class="p" cx="712" cy="112" r="2.7" style="--c:#bd95fb;--x:-472px;--y:151px;--u:135px;--v:-70px;transform-origin:712px 112px;animation-delay:0.49s,3.90s"/>
+<circle class="p" cx="760" cy="112" r="2.7" style="--c:#c29bfc;--x:-637px;--y:260px;--u:136px;--v:-26px;transform-origin:760px 112px;animation-delay:0.48s,4.00s"/>
+<circle class="p" cx="768" cy="112" r="2.7" style="--c:#c39cfc;--x:506px;--y:120px;--u:295px;--v:-47px;transform-origin:768px 112px;animation-delay:0.74s,4.02s"/>
+<circle class="p" cx="776" cy="112" r="2.7" style="--c:#c49dfc;--x:307px;--y:-220px;--u:158px;--v:-23px;transform-origin:776px 112px;animation-delay:0.44s,4.03s"/>
+<circle class="p" cx="784" cy="112" r="2.7" style="--c:#c59efc;--x:563px;--y:-57px;--u:227px;--v:-23px;transform-origin:784px 112px;animation-delay:0.59s,4.05s"/>
+<circle class="p" cx="792" cy="112" r="2.7" style="--c:#c69ffc;--x:703px;--y:71px;--u:256px;--v:-44px;transform-origin:792px 112px;animation-delay:0.48s,4.07s"/>
+<circle class="p" cx="840" cy="112" r="2.7" style="--c:#cba5fd;--x:692px;--y:211px;--u:241px;--v:-68px;transform-origin:840px 112px;animation-delay:0.85s,4.16s"/>
+<circle class="p" cx="848" cy="112" r="2.7" style="--c:#cca6fd;--x:-778px;--y:39px;--u:239px;--v:-50px;transform-origin:848px 112px;animation-delay:0.56s,4.18s"/>
+<circle class="p" cx="856" cy="112" r="2.7" style="--c:#cda7fd;--x:-25px;--y:388px;--u:282px;--v:-67px;transform-origin:856px 112px;animation-delay:0.67s,4.20s"/>
+<circle class="p" cx="864" cy="112" r="2.7" style="--c:#cea8fd;--x:-211px;--y:-208px;--u:254px;--v:-44px;transform-origin:864px 112px;animation-delay:0.84s,4.21s"/>
+<circle class="p" cx="872" cy="112" r="2.7" style="--c:#cea9fd;--x:-551px;--y:-99px;--u:236px;--v:-38px;transform-origin:872px 112px;animation-delay:0.71s,4.23s"/>
+<circle class="p" cx="880" cy="112" r="2.7" style="--c:#cfaafd;--x:17px;--y:251px;--u:253px;--v:-49px;transform-origin:880px 112px;animation-delay:0.85s,4.25s"/>
+<circle class="p" cx="888" cy="112" r="2.7" style="--c:#d0abfd;--x:115px;--y:204px;--u:333px;--v:-28px;transform-origin:888px 112px;animation-delay:0.55s,4.26s"/>
+<circle class="p" cx="896" cy="112" r="2.7" style="--c:#d1acfd;--x:-90px;--y:388px;--u:261px;--v:-46px;transform-origin:896px 112px;animation-delay:0.80s,4.28s"/>
+<circle class="p" cx="904" cy="112" r="2.7" style="--c:#d2adfd;--x:-716px;--y:-73px;--u:305px;--v:-13px;transform-origin:904px 112px;animation-delay:0.65s,4.30s"/>
+<circle class="p" cx="912" cy="112" r="2.7" style="--c:#d3aefd;--x:-347px;--y:-249px;--u:236px;--v:10px;transform-origin:912px 112px;animation-delay:0.53s,4.31s"/>
+<circle class="p" cx="920" cy="112" r="2.7" style="--c:#d4affe;--x:-638px;--y:178px;--u:365px;--v:-42px;transform-origin:920px 112px;animation-delay:0.51s,4.33s"/>
+<circle class="p" cx="928" cy="112" r="2.7" style="--c:#d4b0fe;--x:714px;--y:-184px;--u:260px;--v:-36px;transform-origin:928px 112px;animation-delay:0.87s,4.34s"/>
+<circle class="p" cx="260" cy="120" r="2.7" style="--c:#8b5cf6;--x:73px;--y:242px;--u:-401px;--v:-10px;transform-origin:260px 120px;animation-delay:0.35s,2.98s"/>
+<circle class="p" cx="268" cy="120" r="2.7" style="--c:#8c5ef6;--x:441px;--y:-350px;--u:-137px;--v:-56px;transform-origin:268px 120px;animation-delay:0.07s,2.99s"/>
+<circle class="p" cx="276" cy="120" r="2.7" style="--c:#8d5ef6;--x:-359px;--y:-92px;--u:-271px;--v:-21px;transform-origin:276px 120px;animation-delay:0.28s,3.01s"/>
+<circle class="p" cx="284" cy="120" r="2.7" style="--c:#8e60f6;--x:-661px;--y:151px;--u:-178px;--v:19px;transform-origin:284px 120px;animation-delay:0.12s,3.03s"/>
+<circle class="p" cx="292" cy="120" r="2.7" style="--c:#8f60f6;--x:-50px;--y:399px;--u:-136px;--v:25px;transform-origin:292px 120px;animation-delay:0.16s,3.04s"/>
+<circle class="p" cx="300" cy="120" r="2.7" style="--c:#9062f6;--x:-303px;--y:377px;--u:-194px;--v:-18px;transform-origin:300px 120px;animation-delay:0.05s,3.06s"/>
+<circle class="p" cx="308" cy="120" r="2.7" style="--c:#9162f7;--x:-566px;--y:193px;--u:-176px;--v:14px;transform-origin:308px 120px;animation-delay:0.36s,3.08s"/>
+<circle class="p" cx="316" cy="120" r="2.7" style="--c:#9264f7;--x:419px;--y:129px;--u:-249px;--v:-28px;transform-origin:316px 120px;animation-delay:0.39s,3.09s"/>
+<circle class="p" cx="324" cy="120" r="2.7" style="--c:#9264f7;--x:-107px;--y:-291px;--u:-271px;--v:-44px;transform-origin:324px 120px;animation-delay:0.47s,3.11s"/>
+<circle class="p" cx="332" cy="120" r="2.7" style="--c:#9366f7;--x:545px;--y:135px;--u:-164px;--v:-47px;transform-origin:332px 120px;animation-delay:0.29s,3.13s"/>
+<circle class="p" cx="676" cy="120" r="2.7" style="--c:#b990fb;--x:-73px;--y:422px;--u:146px;--v:-58px;transform-origin:676px 120px;animation-delay:0.75s,3.83s"/>
+<circle class="p" cx="684" cy="120" r="2.7" style="--c:#ba92fb;--x:-777px;--y:40px;--u:137px;--v:-24px;transform-origin:684px 120px;animation-delay:0.33s,3.85s"/>
+<circle class="p" cx="692" cy="120" r="2.7" style="--c:#bb92fb;--x:635px;--y:52px;--u:225px;--v:-109px;transform-origin:692px 120px;animation-delay:0.53s,3.86s"/>
+<circle class="p" cx="700" cy="120" r="2.7" style="--c:#bc94fb;--x:-122px;--y:-277px;--u:115px;--v:-81px;transform-origin:700px 120px;animation-delay:0.41s,3.88s"/>
+<circle class="p" cx="708" cy="120" r="2.7" style="--c:#bc94fb;--x:-351px;--y:-275px;--u:212px;--v:-58px;transform-origin:708px 120px;animation-delay:0.74s,3.89s"/>
+<circle class="p" cx="764" cy="120" r="2.7" style="--c:#c39cfc;--x:572px;--y:-30px;--u:125px;--v:-68px;transform-origin:764px 120px;animation-delay:0.57s,4.01s"/>
+<circle class="p" cx="772" cy="120" r="2.7" style="--c:#c39cfc;--x:471px;--y:-228px;--u:300px;--v:-42px;transform-origin:772px 120px;animation-delay:0.52s,4.03s"/>
+<circle class="p" cx="780" cy="120" r="2.7" style="--c:#c49efc;--x:139px;--y:-217px;--u:274px;--v:-55px;transform-origin:780px 120px;animation-delay:0.60s,4.04s"/>
+<circle class="p" cx="788" cy="120" r="2.7" style="--c:#c59efc;--x:-313px;--y:347px;--u:256px;--v:-66px;transform-origin:788px 120px;animation-delay:0.69s,4.06s"/>
+<circle class="p" cx="796" cy="120" r="2.7" style="--c:#c6a0fc;--x:-451px;--y:169px;--u:268px;--v:-79px;transform-origin:796px 120px;animation-delay:0.48s,4.07s"/>
+<circle class="p" cx="836" cy="120" r="2.7" style="--c:#caa4fd;--x:597px;--y:137px;--u:209px;--v:4px;transform-origin:836px 120px;animation-delay:0.43s,4.16s"/>
+<circle class="p" cx="844" cy="120" r="2.7" style="--c:#cba6fd;--x:-15px;--y:-376px;--u:338px;--v:-33px;transform-origin:844px 120px;animation-delay:0.72s,4.17s"/>
+<circle class="p" cx="852" cy="120" r="2.7" style="--c:#cca6fd;--x:273px;--y:-412px;--u:179px;--v:-52px;transform-origin:852px 120px;animation-delay:0.78s,4.19s"/>
+<circle class="p" cx="860" cy="120" r="2.7" style="--c:#cda8fd;--x:-705px;--y:85px;--u:357px;--v:-18px;transform-origin:860px 120px;animation-delay:0.50s,4.21s"/>
+<circle class="p" cx="868" cy="120" r="2.7" style="--c:#cea8fd;--x:-384px;--y:5px;--u:342px;--v:-31px;transform-origin:868px 120px;animation-delay:0.51s,4.22s"/>
+<circle class="p" cx="876" cy="120" r="2.7" style="--c:#cfaafd;--x:66px;--y:416px;--u:269px;--v:-23px;transform-origin:876px 120px;animation-delay:0.70s,4.24s"/>
+<circle class="p" cx="884" cy="120" r="2.7" style="--c:#d0aafd;--x:-350px;--y:156px;--u:246px;--v:-30px;transform-origin:884px 120px;animation-delay:0.72s,4.25s"/>
+<circle class="p" cx="892" cy="120" r="2.7" style="--c:#d1acfd;--x:302px;--y:264px;--u:129px;--v:-9px;transform-origin:892px 120px;animation-delay:0.56s,4.27s"/>
+<circle class="p" cx="900" cy="120" r="2.7" style="--c:#d1acfd;--x:-717px;--y:213px;--u:342px;--v:-72px;transform-origin:900px 120px;animation-delay:0.69s,4.29s"/>
+<circle class="p" cx="908" cy="120" r="2.7" style="--c:#d2aefd;--x:375px;--y:-168px;--u:288px;--v:-9px;transform-origin:908px 120px;animation-delay:0.85s,4.30s"/>
+<circle class="p" cx="916" cy="120" r="2.7" style="--c:#d3aefe;--x:-137px;--y:266px;--u:182px;--v:-41px;transform-origin:916px 120px;animation-delay:0.69s,4.32s"/>
+<circle class="p" cx="924" cy="120" r="2.7" style="--c:#d4b0fe;--x:190px;--y:245px;--u:238px;--v:-47px;transform-origin:924px 120px;animation-delay:0.51s,4.34s"/>
+<circle class="p" cx="932" cy="120" r="2.7" style="--c:#d5b0fe;--x:-5px;--y:269px;--u:275px;--v:-59px;transform-origin:932px 120px;animation-delay:0.71s,4.35s"/>
+<circle class="p" cx="256" cy="128" r="2.7" style="--c:#8b5cf6;--x:372px;--y:48px;--u:-371px;--v:-32px;transform-origin:256px 128px;animation-delay:0.19s,2.97s"/>
+<circle class="p" cx="264" cy="128" r="2.7" style="--c:#8c5df6;--x:345px;--y:-185px;--u:-143px;--v:14px;transform-origin:264px 128px;animation-delay:0.10s,2.99s"/>
+<circle class="p" cx="272" cy="128" r="2.7" style="--c:#8d5ef6;--x:539px;--y:151px;--u:-173px;--v:7px;transform-origin:272px 128px;animation-delay:0.34s,3.00s"/>
+<circle class="p" cx="280" cy="128" r="2.7" style="--c:#8e5ff6;--x:660px;--y:14px;--u:-320px;--v:-63px;transform-origin:280px 128px;animation-delay:0.19s,3.02s"/>
+<circle class="p" cx="288" cy="128" r="2.7" style="--c:#8e60f6;--x:789px;--y:124px;--u:-129px;--v:20px;transform-origin:288px 128px;animation-delay:0.43s,3.04s"/>
+<circle class="p" cx="680" cy="128" r="2.7" style="--c:#b991fb;--x:235px;--y:-280px;--u:210px;--v:-112px;transform-origin:680px 128px;animation-delay:0.32s,3.84s"/>
+<circle class="p" cx="688" cy="128" r="2.7" style="--c:#ba92fb;--x:-593px;--y:9px;--u:237px;--v:-61px;transform-origin:688px 128px;animation-delay:0.38s,3.85s"/>
+<circle class="p" cx="696" cy="128" r="2.7" style="--c:#bb93fb;--x:-652px;--y:-78px;--u:196px;--v:-29px;transform-origin:696px 128px;animation-delay:0.65s,3.87s"/>
+<circle class="p" cx="704" cy="128" r="2.7" style="--c:#bc94fb;--x:-350px;--y:109px;--u:325px;--v:-93px;transform-origin:704px 128px;animation-delay:0.33s,3.89s"/>
+<circle class="p" cx="712" cy="128" r="2.7" style="--c:#bd95fb;--x:77px;--y:-401px;--u:266px;--v:-82px;transform-origin:712px 128px;animation-delay:0.79s,3.90s"/>
+<circle class="p" cx="760" cy="128" r="2.7" style="--c:#c29bfc;--x:-411px;--y:99px;--u:129px;--v:-24px;transform-origin:760px 128px;animation-delay:0.54s,4.00s"/>
+<circle class="p" cx="768" cy="128" r="2.7" style="--c:#c39cfc;--x:63px;--y:-238px;--u:119px;--v:-1px;transform-origin:768px 128px;animation-delay:0.56s,4.02s"/>
+<circle class="p" cx="776" cy="128" r="2.7" style="--c:#c49dfc;--x:-707px;--y:-192px;--u:282px;--v:-64px;transform-origin:776px 128px;animation-delay:0.45s,4.03s"/>
+<circle class="p" cx="784" cy="128" r="2.7" style="--c:#c59efc;--x:193px;--y:199px;--u:247px;--v:-13px;transform-origin:784px 128px;animation-delay:0.78s,4.05s"/>
+<circle class="p" cx="792" cy="128" r="2.7" style="--c:#c69ffc;--x:-238px;--y:390px;--u:180px;--v:-37px;transform-origin:792px 128px;animation-delay:0.68s,4.07s"/>
+<circle class="p" cx="832" cy="128" r="2.7" style="--c:#caa4fd;--x:-274px;--y:-174px;--u:321px;--v:-7px;transform-origin:832px 128px;animation-delay:0.73s,4.15s"/>
+<circle class="p" cx="840" cy="128" r="2.7" style="--c:#cba5fd;--x:406px;--y:-282px;--u:259px;--v:-36px;transform-origin:840px 128px;animation-delay:0.70s,4.16s"/>
+<circle class="p" cx="848" cy="128" r="2.7" style="--c:#cca6fd;--x:766px;--y:113px;--u:164px;--v:-48px;transform-origin:848px 128px;animation-delay:0.91s,4.18s"/>
+<circle class="p" cx="856" cy="128" r="2.7" style="--c:#cda7fd;--x:186px;--y:-234px;--u:375px;--v:-25px;transform-origin:856px 128px;animation-delay:0.76s,4.20s"/>
+<circle class="p" cx="864" cy="128" r="2.7" style="--c:#cea8fd;--x:-248px;--y:271px;--u:274px;--v:-5px;transform-origin:864px 128px;animation-delay:0.76s,4.21s"/>
+<circle class="p" cx="872" cy="128" r="2.7" style="--c:#cea9fd;--x:-175px;--y:252px;--u:220px;--v:-24px;transform-origin:872px 128px;animation-delay:0.53s,4.23s"/>
+<circle class="p" cx="880" cy="128" r="2.7" style="--c:#cfaafd;--x:814px;--y:10px;--u:245px;--v:-16px;transform-origin:880px 128px;animation-delay:0.85s,4.25s"/>
+<circle class="p" cx="888" cy="128" r="2.7" style="--c:#d0abfd;--x:381px;--y:-347px;--u:199px;--v:-35px;transform-origin:888px 128px;animation-delay:0.63s,4.26s"/>
+<circle class="p" cx="896" cy="128" r="2.7" style="--c:#d1acfd;--x:194px;--y:-313px;--u:258px;--v:-58px;transform-origin:896px 128px;animation-delay:0.92s,4.28s"/>
+<circle class="p" cx="904" cy="128" r="2.7" style="--c:#d2adfd;--x:-272px;--y:353px;--u:178px;--v:17px;transform-origin:904px 128px;animation-delay:0.79s,4.30s"/>
+<circle class="p" cx="912" cy="128" r="2.7" style="--c:#d3aefd;--x:84px;--y:-210px;--u:164px;--v:1px;transform-origin:912px 128px;animation-delay:0.52s,4.31s"/>
+<circle class="p" cx="920" cy="128" r="2.7" style="--c:#d4affe;--x:521px;--y:312px;--u:232px;--v:5px;transform-origin:920px 128px;animation-delay:0.81s,4.33s"/>
+<circle class="p" cx="928" cy="128" r="2.7" style="--c:#d4b0fe;--x:-86px;--y:-258px;--u:346px;--v:-49px;transform-origin:928px 128px;animation-delay:0.64s,4.34s"/>
+<circle class="p" cx="936" cy="128" r="2.7" style="--c:#d5b1fe;--x:-588px;--y:-280px;--u:228px;--v:16px;transform-origin:936px 128px;animation-delay:0.72s,4.36s"/>
+<circle class="p" cx="944" cy="128" r="2.7" style="--c:#d6b2fe;--x:-545px;--y:-195px;--u:185px;--v:-40px;transform-origin:944px 128px;animation-delay:0.69s,4.38s"/>
+<circle class="p" cx="260" cy="136" r="2.7" style="--c:#8b5cf6;--x:-329px;--y:-209px;--u:-228px;--v:9px;transform-origin:260px 136px;animation-delay:0.14s,2.98s"/>
+<circle class="p" cx="268" cy="136" r="2.7" style="--c:#8c5ef6;--x:46px;--y:-219px;--u:-307px;--v:-26px;transform-origin:268px 136px;animation-delay:0.27s,2.99s"/>
+<circle class="p" cx="276" cy="136" r="2.7" style="--c:#8d5ef6;--x:-291px;--y:-395px;--u:-197px;--v:15px;transform-origin:276px 136px;animation-delay:0.38s,3.01s"/>
+<circle class="p" cx="284" cy="136" r="2.7" style="--c:#8e60f6;--x:-377px;--y:217px;--u:-256px;--v:-29px;transform-origin:284px 136px;animation-delay:0.06s,3.03s"/>
+<circle class="p" cx="292" cy="136" r="2.7" style="--c:#8f60f6;--x:81px;--y:355px;--u:-384px;--v:-25px;transform-origin:292px 136px;animation-delay:0.18s,3.04s"/>
+<circle class="p" cx="348" cy="136" r="2.7" style="--c:#9568f7;--x:746px;--y:-89px;--u:-328px;--v:-12px;transform-origin:348px 136px;animation-delay:0.44s,3.16s"/>
+<circle class="p" cx="356" cy="136" r="2.7" style="--c:#9668f7;--x:90px;--y:275px;--u:-294px;--v:-36px;transform-origin:356px 136px;animation-delay:0.09s,3.17s"/>
+<circle class="p" cx="364" cy="136" r="2.7" style="--c:#976af7;--x:-648px;--y:26px;--u:-185px;--v:-8px;transform-origin:364px 136px;animation-delay:0.23s,3.19s"/>
+<circle class="p" cx="372" cy="136" r="2.7" style="--c:#986af7;--x:-609px;--y:-49px;--u:-253px;--v:-52px;transform-origin:372px 136px;animation-delay:0.27s,3.21s"/>
+<circle class="p" cx="380" cy="136" r="2.7" style="--c:#996cf7;--x:213px;--y:-218px;--u:-118px;--v:3px;transform-origin:380px 136px;animation-delay:0.31s,3.22s"/>
+<circle class="p" cx="420" cy="136" r="2.7" style="--c:#9d70f8;--x:409px;--y:95px;--u:-314px;--v:-10px;transform-origin:420px 136px;animation-delay:0.60s,3.31s"/>
+<circle class="p" cx="428" cy="136" r="2.7" style="--c:#9e72f8;--x:696px;--y:141px;--u:-341px;--v:-37px;transform-origin:428px 136px;animation-delay:0.42s,3.32s"/>
+<circle class="p" cx="436" cy="136" r="2.7" style="--c:#9f72f8;--x:-593px;--y:-36px;--u:-217px;--v:-58px;transform-origin:436px 136px;animation-delay:0.14s,3.34s"/>
+<circle class="p" cx="444" cy="136" r="2.7" style="--c:#a074f8;--x:177px;--y:228px;--u:-384px;--v:-39px;transform-origin:444px 136px;animation-delay:0.46s,3.35s"/>
+<circle class="p" cx="452" cy="136" r="2.7" style="--c:#a074f8;--x:183px;--y:292px;--u:-248px;--v:-25px;transform-origin:452px 136px;animation-delay:0.35s,3.37s"/>
+<circle class="p" cx="468" cy="136" r="2.7" style="--c:#a276f8;--x:-457px;--y:-217px;--u:-141px;--v:15px;transform-origin:468px 136px;animation-delay:0.51s,3.40s"/>
+<circle class="p" cx="476" cy="136" r="2.7" style="--c:#a378f8;--x:-611px;--y:47px;--u:-229px;--v:-5px;transform-origin:476px 136px;animation-delay:0.20s,3.42s"/>
+<circle class="p" cx="484" cy="136" r="2.7" style="--c:#a478f9;--x:-256px;--y:-208px;--u:-386px;--v:-55px;transform-origin:484px 136px;animation-delay:0.22s,3.44s"/>
+<circle class="p" cx="492" cy="136" r="2.7" style="--c:#a57af9;--x:610px;--y:-273px;--u:-372px;--v:-104px;transform-origin:492px 136px;animation-delay:0.49s,3.45s"/>
+<circle class="p" cx="500" cy="136" r="2.7" style="--c:#a67af9;--x:-293px;--y:-338px;--u:-308px;--v:-88px;transform-origin:500px 136px;animation-delay:0.64s,3.47s"/>
+<circle class="p" cx="524" cy="136" r="2.7" style="--c:#a87ef9;--x:329px;--y:-142px;--u:-271px;--v:-33px;transform-origin:524px 136px;animation-delay:0.61s,3.52s"/>
+<circle class="p" cx="532" cy="136" r="2.7" style="--c:#a97ef9;--x:132px;--y:237px;--u:-356px;--v:-107px;transform-origin:532px 136px;animation-delay:0.50s,3.53s"/>
+<circle class="p" cx="580" cy="136" r="2.7" style="--c:#ae84fa;--x:-548px;--y:285px;--u:-199px;--v:-163px;transform-origin:580px 136px;animation-delay:0.50s,3.63s"/>
+<circle class="p" cx="588" cy="136" r="2.7" style="--c:#af86fa;--x:-604px;--y:59px;--u:-113px;--v:-48px;transform-origin:588px 136px;animation-delay:0.35s,3.65s"/>
+<circle class="p" cx="596" cy="136" r="2.7" style="--c:#b086fa;--x:545px;--y:-265px;--u:-75px;--v:-148px;transform-origin:596px 136px;animation-delay:0.33s,3.67s"/>
+<circle class="p" cx="604" cy="136" r="2.7" style="--c:#b188fa;--x:420px;--y:48px;--u:-63px;--v:-163px;transform-origin:604px 136px;animation-delay:0.60s,3.68s"/>
+<circle class="p" cx="612" cy="136" r="2.7" style="--c:#b288fa;--x:433px;--y:47px;--u:-0px;--v:-239px;transform-origin:612px 136px;animation-delay:0.28s,3.70s"/>
+<circle class="p" cx="620" cy="136" r="2.7" style="--c:#b38afa;--x:444px;--y:-309px;--u:102px;--v:-120px;transform-origin:620px 136px;animation-delay:0.59s,3.71s"/>
+<circle class="p" cx="676" cy="136" r="2.7" style="--c:#b990fb;--x:519px;--y:-269px;--u:272px;--v:-113px;transform-origin:676px 136px;animation-delay:0.40s,3.83s"/>
+<circle class="p" cx="684" cy="136" r="2.7" style="--c:#ba92fb;--x:780px;--y:93px;--u:351px;--v:-130px;transform-origin:684px 136px;animation-delay:0.68s,3.85s"/>
+<circle class="p" cx="692" cy="136" r="2.7" style="--c:#bb92fb;--x:-398px;--y:-240px;--u:184px;--v:-31px;transform-origin:692px 136px;animation-delay:0.46s,3.86s"/>
+<circle class="p" cx="700" cy="136" r="2.7" style="--c:#bc94fb;--x:-256px;--y:233px;--u:246px;--v:-88px;transform-origin:700px 136px;animation-delay:0.70s,3.88s"/>
+<circle class="p" cx="708" cy="136" r="2.7" style="--c:#bc94fb;--x:607px;--y:-211px;--u:269px;--v:-78px;transform-origin:708px 136px;animation-delay:0.69s,3.89s"/>
+<circle class="p" cx="764" cy="136" r="2.7" style="--c:#c39cfc;--x:96px;--y:-210px;--u:227px;--v:-40px;transform-origin:764px 136px;animation-delay:0.38s,4.01s"/>
+<circle class="p" cx="772" cy="136" r="2.7" style="--c:#c39cfc;--x:-635px;--y:-154px;--u:338px;--v:-62px;transform-origin:772px 136px;animation-delay:0.58s,4.03s"/>
+<circle class="p" cx="780" cy="136" r="2.7" style="--c:#c49efc;--x:-501px;--y:-41px;--u:279px;--v:-53px;transform-origin:780px 136px;animation-delay:0.42s,4.04s"/>
+<circle class="p" cx="788" cy="136" r="2.7" style="--c:#c59efc;--x:-251px;--y:-385px;--u:374px;--v:-9px;transform-origin:788px 136px;animation-delay:0.64s,4.06s"/>
+<circle class="p" cx="796" cy="136" r="2.7" style="--c:#c6a0fc;--x:-397px;--y:-116px;--u:366px;--v:-61px;transform-origin:796px 136px;animation-delay:0.47s,4.07s"/>
+<circle class="p" cx="828" cy="136" r="2.7" style="--c:#caa4fc;--x:665px;--y:-148px;--u:294px;--v:-21px;transform-origin:828px 136px;animation-delay:0.46s,4.14s"/>
+<circle class="p" cx="836" cy="136" r="2.7" style="--c:#caa4fd;--x:-195px;--y:206px;--u:391px;--v:-16px;transform-origin:836px 136px;animation-delay:0.62s,4.16s"/>
+<circle class="p" cx="844" cy="136" r="2.7" style="--c:#cba6fd;--x:-331px;--y:-237px;--u:205px;--v:-16px;transform-origin:844px 136px;animation-delay:0.50s,4.17s"/>
+<circle class="p" cx="852" cy="136" r="2.7" style="--c:#cca6fd;--x:654px;--y:-40px;--u:334px;--v:-26px;transform-origin:852px 136px;animation-delay:0.77s,4.19s"/>
+<circle class="p" cx="860" cy="136" r="2.7" style="--c:#cda8fd;--x:-312px;--y:-133px;--u:279px;--v:5px;transform-origin:860px 136px;animation-delay:0.65s,4.21s"/>
+<circle class="p" cx="868" cy="136" r="2.7" style="--c:#cea8fd;--x:-493px;--y:-95px;--u:264px;--v:-41px;transform-origin:868px 136px;animation-delay:0.55s,4.22s"/>
+<circle class="p" cx="908" cy="136" r="2.7" style="--c:#d2aefd;--x:-334px;--y:315px;--u:306px;--v:-41px;transform-origin:908px 136px;animation-delay:0.84s,4.30s"/>
+<circle class="p" cx="916" cy="136" r="2.7" style="--c:#d3aefe;--x:301px;--y:-318px;--u:350px;--v:-5px;transform-origin:916px 136px;animation-delay:0.77s,4.32s"/>
+<circle class="p" cx="924" cy="136" r="2.7" style="--c:#d4b0fe;--x:-281px;--y:217px;--u:348px;--v:10px;transform-origin:924px 136px;animation-delay:0.97s,4.34s"/>
+<circle class="p" cx="932" cy="136" r="2.7" style="--c:#d5b0fe;--x:342px;--y:316px;--u:158px;--v:-41px;transform-origin:932px 136px;animation-delay:0.63s,4.35s"/>
+<circle class="p" cx="940" cy="136" r="2.7" style="--c:#d6b2fe;--x:-147px;--y:263px;--u:198px;--v:-29px;transform-origin:940px 136px;animation-delay:0.93s,4.37s"/>
+<circle class="p" cx="948" cy="136" r="2.7" style="--c:#d7b2fe;--x:-376px;--y:48px;--u:338px;--v:-45px;transform-origin:948px 136px;animation-delay:0.98s,4.39s"/>
+<circle class="p" cx="256" cy="144" r="2.7" style="--c:#8b5cf6;--x:-112px;--y:205px;--u:-182px;--v:-49px;transform-origin:256px 144px;animation-delay:0.12s,2.97s"/>
+<circle class="p" cx="264" cy="144" r="2.7" style="--c:#8c5df6;--x:415px;--y:-302px;--u:-269px;--v:14px;transform-origin:264px 144px;animation-delay:0.34s,2.99s"/>
+<circle class="p" cx="272" cy="144" r="2.7" style="--c:#8d5ef6;--x:-441px;--y:-345px;--u:-287px;--v:-36px;transform-origin:272px 144px;animation-delay:0.10s,3.00s"/>
+<circle class="p" cx="280" cy="144" r="2.7" style="--c:#8e5ff6;--x:405px;--y:221px;--u:-186px;--v:21px;transform-origin:280px 144px;animation-delay:0.14s,3.02s"/>
+<circle class="p" cx="288" cy="144" r="2.7" style="--c:#8e60f6;--x:-561px;--y:224px;--u:-149px;--v:-11px;transform-origin:288px 144px;animation-delay:0.03s,3.04s"/>
+<circle class="p" cx="352" cy="144" r="2.7" style="--c:#9668f7;--x:383px;--y:-260px;--u:-268px;--v:12px;transform-origin:352px 144px;animation-delay:0.23s,3.17s"/>
+<circle class="p" cx="360" cy="144" r="2.7" style="--c:#9669f7;--x:744px;--y:27px;--u:-388px;--v:-44px;transform-origin:360px 144px;animation-delay:0.18s,3.18s"/>
+<circle class="p" cx="368" cy="144" r="2.7" style="--c:#976af7;--x:-168px;--y:-429px;--u:-199px;--v:15px;transform-origin:368px 144px;animation-delay:0.31s,3.20s"/>
+<circle class="p" cx="376" cy="144" r="2.7" style="--c:#986bf7;--x:164px;--y:311px;--u:-120px;--v:-21px;transform-origin:376px 144px;animation-delay:0.26s,3.22s"/>
+<circle class="p" cx="384" cy="144" r="2.7" style="--c:#996cf7;--x:-29px;--y:-319px;--u:-401px;--v:-27px;transform-origin:384px 144px;animation-delay:0.56s,3.23s"/>
+<circle class="p" cx="416" cy="144" r="2.7" style="--c:#9c70f8;--x:-85px;--y:-355px;--u:-311px;--v:-35px;transform-origin:416px 144px;animation-delay:0.14s,3.30s"/>
+<circle class="p" cx="424" cy="144" r="2.7" style="--c:#9d71f8;--x:697px;--y:196px;--u:-274px;--v:-20px;transform-origin:424px 144px;animation-delay:0.17s,3.31s"/>
+<circle class="p" cx="432" cy="144" r="2.7" style="--c:#9e72f8;--x:-183px;--y:289px;--u:-328px;--v:5px;transform-origin:432px 144px;animation-delay:0.61s,3.33s"/>
+<circle class="p" cx="440" cy="144" r="2.7" style="--c:#9f73f8;--x:-440px;--y:59px;--u:-394px;--v:-12px;transform-origin:440px 144px;animation-delay:0.23s,3.35s"/>
+<circle class="p" cx="448" cy="144" r="2.7" style="--c:#a074f8;--x:-437px;--y:-299px;--u:-360px;--v:-22px;transform-origin:448px 144px;animation-delay:0.55s,3.36s"/>
+<circle class="p" cx="472" cy="144" r="2.7" style="--c:#a377f8;--x:158px;--y:-297px;--u:-353px;--v:-34px;transform-origin:472px 144px;animation-delay:0.54s,3.41s"/>
+<circle class="p" cx="480" cy="144" r="2.7" style="--c:#a478f9;--x:-711px;--y:76px;--u:-176px;--v:-10px;transform-origin:480px 144px;animation-delay:0.65s,3.43s"/>
+<circle class="p" cx="488" cy="144" r="2.7" style="--c:#a479f9;--x:-256px;--y:-294px;--u:-303px;--v:-57px;transform-origin:488px 144px;animation-delay:0.49s,3.44s"/>
+<circle class="p" cx="496" cy="144" r="2.7" style="--c:#a57af9;--x:-254px;--y:295px;--u:-316px;--v:-11px;transform-origin:496px 144px;animation-delay:0.25s,3.46s"/>
+<circle class="p" cx="504" cy="144" r="2.7" style="--c:#a67bf9;--x:-180px;--y:285px;--u:-151px;--v:-39px;transform-origin:504px 144px;animation-delay:0.65s,3.48s"/>
+<circle class="p" cx="512" cy="144" r="2.7" style="--c:#a77cf9;--x:-522px;--y:-56px;--u:-259px;--v:-71px;transform-origin:512px 144px;animation-delay:0.22s,3.49s"/>
+<circle class="p" cx="520" cy="144" r="2.7" style="--c:#a87df9;--x:-173px;--y:343px;--u:-241px;--v:-77px;transform-origin:520px 144px;animation-delay:0.41s,3.51s"/>
+<circle class="p" cx="528" cy="144" r="2.7" style="--c:#a97ef9;--x:103px;--y:-253px;--u:-224px;--v:-39px;transform-origin:528px 144px;animation-delay:0.54s,3.53s"/>
+<circle class="p" cx="536" cy="144" r="2.7" style="--c:#aa7ff9;--x:415px;--y:-33px;--u:-334px;--v:-68px;transform-origin:536px 144px;animation-delay:0.35s,3.54s"/>
+<circle class="p" cx="568" cy="144" r="2.7" style="--c:#ad83fa;--x:-473px;--y:9px;--u:-109px;--v:-44px;transform-origin:568px 144px;animation-delay:0.28s,3.61s"/>
+<circle class="p" cx="576" cy="144" r="2.7" style="--c:#ae84fa;--x:415px;--y:210px;--u:-273px;--v:-138px;transform-origin:576px 144px;animation-delay:0.47s,3.62s"/>
+<circle class="p" cx="584" cy="144" r="2.7" style="--c:#af85fa;--x:570px;--y:-212px;--u:-168px;--v:-91px;transform-origin:584px 144px;animation-delay:0.60s,3.64s"/>
+<circle class="p" cx="592" cy="144" r="2.7" style="--c:#b086fa;--x:278px;--y:242px;--u:-170px;--v:-195px;transform-origin:592px 144px;animation-delay:0.47s,3.66s"/>
+<circle class="p" cx="600" cy="144" r="2.7" style="--c:#b187fa;--x:-733px;--y:203px;--u:-121px;--v:-212px;transform-origin:600px 144px;animation-delay:0.57s,3.67s"/>
+<circle class="p" cx="608" cy="144" r="2.7" style="--c:#b288fa;--x:397px;--y:28px;--u:40px;--v:-197px;transform-origin:608px 144px;animation-delay:0.30s,3.69s"/>
+<circle class="p" cx="616" cy="144" r="2.7" style="--c:#b289fa;--x:-710px;--y:39px;--u:32px;--v:-123px;transform-origin:616px 144px;animation-delay:0.32s,3.71s"/>
+<circle class="p" cx="624" cy="144" r="2.7" style="--c:#b38afa;--x:555px;--y:206px;--u:145px;--v:-125px;transform-origin:624px 144px;animation-delay:0.72s,3.72s"/>
+<circle class="p" cx="632" cy="144" r="2.7" style="--c:#b48bfa;--x:-113px;--y:285px;--u:106px;--v:-116px;transform-origin:632px 144px;animation-delay:0.44s,3.74s"/>
+<circle class="p" cx="680" cy="144" r="2.7" style="--c:#b991fb;--x:-526px;--y:11px;--u:387px;--v:-96px;transform-origin:680px 144px;animation-delay:0.40s,3.84s"/>
+<circle class="p" cx="688" cy="144" r="2.7" style="--c:#ba92fb;--x:-431px;--y:12px;--u:195px;--v:-67px;transform-origin:688px 144px;animation-delay:0.79s,3.85s"/>
+<circle class="p" cx="696" cy="144" r="2.7" style="--c:#bb93fb;--x:698px;--y:235px;--u:232px;--v:-51px;transform-origin:696px 144px;animation-delay:0.60s,3.87s"/>
+<circle class="p" cx="704" cy="144" r="2.7" style="--c:#bc94fb;--x:-344px;--y:140px;--u:172px;--v:-28px;transform-origin:704px 144px;animation-delay:0.70s,3.89s"/>
+<circle class="p" cx="712" cy="144" r="2.7" style="--c:#bd95fb;--x:558px;--y:122px;--u:254px;--v:-71px;transform-origin:712px 144px;animation-delay:0.66s,3.90s"/>
+<circle class="p" cx="760" cy="144" r="2.7" style="--c:#c29bfc;--x:-286px;--y:-391px;--u:121px;--v:-7px;transform-origin:760px 144px;animation-delay:0.67s,4.00s"/>
+<circle class="p" cx="768" cy="144" r="2.7" style="--c:#c39cfc;--x:309px;--y:328px;--u:338px;--v:-68px;transform-origin:768px 144px;animation-delay:0.83s,4.02s"/>
+<circle class="p" cx="776" cy="144" r="2.7" style="--c:#c49dfc;--x:761px;--y:35px;--u:156px;--v:-0px;transform-origin:776px 144px;animation-delay:0.80s,4.03s"/>
+<circle class="p" cx="784" cy="144" r="2.7" style="--c:#c59efc;--x:157px;--y:199px;--u:149px;--v:-7px;transform-origin:784px 144px;animation-delay:0.83s,4.05s"/>
+<circle class="p" cx="792" cy="144" r="2.7" style="--c:#c69ffc;--x:-610px;--y:5px;--u:357px;--v:-37px;transform-origin:792px 144px;animation-delay:0.73s,4.07s"/>
+<circle class="p" cx="824" cy="144" r="2.7" style="--c:#c9a3fc;--x:-338px;--y:127px;--u:309px;--v:16px;transform-origin:824px 144px;animation-delay:0.73s,4.13s"/>
+<circle class="p" cx="832" cy="144" r="2.7" style="--c:#caa4fd;--x:403px;--y:327px;--u:237px;--v:-22px;transform-origin:832px 144px;animation-delay:0.86s,4.15s"/>
+<circle class="p" cx="840" cy="144" r="2.7" style="--c:#cba5fd;--x:-397px;--y:-223px;--u:155px;--v:29px;transform-origin:840px 144px;animation-delay:0.84s,4.16s"/>
+<circle class="p" cx="848" cy="144" r="2.7" style="--c:#cca6fd;--x:86px;--y:234px;--u:234px;--v:-12px;transform-origin:848px 144px;animation-delay:0.65s,4.18s"/>
+<circle class="p" cx="856" cy="144" r="2.7" style="--c:#cda7fd;--x:-29px;--y:-432px;--u:247px;--v:0px;transform-origin:856px 144px;animation-delay:0.50s,4.20s"/>
+<circle class="p" cx="864" cy="144" r="2.7" style="--c:#cea8fd;--x:30px;--y:-279px;--u:272px;--v:-4px;transform-origin:864px 144px;animation-delay:0.88s,4.21s"/>
+<circle class="p" cx="912" cy="144" r="2.7" style="--c:#d3aefd;--x:345px;--y:-115px;--u:112px;--v:23px;transform-origin:912px 144px;animation-delay:0.81s,4.31s"/>
+<circle class="p" cx="920" cy="144" r="2.7" style="--c:#d4affe;--x:-406px;--y:-205px;--u:222px;--v:25px;transform-origin:920px 144px;animation-delay:0.89s,4.33s"/>
+<circle class="p" cx="928" cy="144" r="2.7" style="--c:#d4b0fe;--x:-402px;--y:-181px;--u:385px;--v:-22px;transform-origin:928px 144px;animation-delay:0.56s,4.34s"/>
+<circle class="p" cx="936" cy="144" r="2.7" style="--c:#d5b1fe;--x:422px;--y:-50px;--u:341px;--v:5px;transform-origin:936px 144px;animation-delay:0.72s,4.36s"/>
+<circle class="p" cx="944" cy="144" r="2.7" style="--c:#d6b2fe;--x:102px;--y:-314px;--u:225px;--v:-24px;transform-origin:944px 144px;animation-delay:0.63s,4.38s"/>
+<circle class="p" cx="260" cy="152" r="2.7" style="--c:#8b5cf6;--x:-480px;--y:-254px;--u:-324px;--v:19px;transform-origin:260px 152px;animation-delay:0.37s,2.98s"/>
+<circle class="p" cx="268" cy="152" r="2.7" style="--c:#8c5ef6;--x:444px;--y:24px;--u:-333px;--v:27px;transform-origin:268px 152px;animation-delay:0.13s,2.99s"/>
+<circle class="p" cx="276" cy="152" r="2.7" style="--c:#8d5ef6;--x:-415px;--y:195px;--u:-346px;--v:-15px;transform-origin:276px 152px;animation-delay:0.36s,3.01s"/>
+<circle class="p" cx="284" cy="152" r="2.7" style="--c:#8e60f6;--x:-216px;--y:247px;--u:-144px;--v:15px;transform-origin:284px 152px;animation-delay:0.41s,3.03s"/>
+<circle class="p" cx="292" cy="152" r="2.7" style="--c:#8f60f6;--x:-106px;--y:236px;--u:-314px;--v:-41px;transform-origin:292px 152px;animation-delay:0.51s,3.04s"/>
+<circle class="p" cx="300" cy="152" r="2.7" style="--c:#9062f6;--x:182px;--y:-327px;--u:-326px;--v:-9px;transform-origin:300px 152px;animation-delay:0.30s,3.06s"/>
+<circle class="p" cx="308" cy="152" r="2.7" style="--c:#9162f7;--x:-545px;--y:29px;--u:-311px;--v:26px;transform-origin:308px 152px;animation-delay:0.19s,3.08s"/>
+<circle class="p" cx="316" cy="152" r="2.7" style="--c:#9264f7;--x:518px;--y:108px;--u:-275px;--v:-5px;transform-origin:316px 152px;animation-delay:0.05s,3.09s"/>
+<circle class="p" cx="324" cy="152" r="2.7" style="--c:#9264f7;--x:-463px;--y:225px;--u:-280px;--v:-46px;transform-origin:324px 152px;animation-delay:0.25s,3.11s"/>
+<circle class="p" cx="332" cy="152" r="2.7" style="--c:#9366f7;--x:-490px;--y:-36px;--u:-354px;--v:-13px;transform-origin:332px 152px;animation-delay:0.15s,3.13s"/>
+<circle class="p" cx="356" cy="152" r="2.7" style="--c:#9668f7;--x:98px;--y:225px;--u:-350px;--v:-9px;transform-origin:356px 152px;animation-delay:0.25s,3.17s"/>
+<circle class="p" cx="364" cy="152" r="2.7" style="--c:#976af7;--x:140px;--y:-409px;--u:-165px;--v:-10px;transform-origin:364px 152px;animation-delay:0.51s,3.19s"/>
+<circle class="p" cx="372" cy="152" r="2.7" style="--c:#986af7;--x:-404px;--y:232px;--u:-174px;--v:-45px;transform-origin:372px 152px;animation-delay:0.22s,3.21s"/>
+<circle class="p" cx="380" cy="152" r="2.7" style="--c:#996cf7;--x:-329px;--y:-144px;--u:-159px;--v:-4px;transform-origin:380px 152px;animation-delay:0.38s,3.22s"/>
+<circle class="p" cx="388" cy="152" r="2.7" style="--c:#996cf8;--x:179px;--y:422px;--u:-239px;--v:-15px;transform-origin:388px 152px;animation-delay:0.39s,3.24s"/>
+<circle class="p" cx="420" cy="152" r="2.7" style="--c:#9d70f8;--x:-339px;--y:-152px;--u:-354px;--v:19px;transform-origin:420px 152px;animation-delay:0.31s,3.31s"/>
+<circle class="p" cx="428" cy="152" r="2.7" style="--c:#9e72f8;--x:389px;--y:37px;--u:-211px;--v:-15px;transform-origin:428px 152px;animation-delay:0.54s,3.32s"/>
+<circle class="p" cx="436" cy="152" r="2.7" style="--c:#9f72f8;--x:600px;--y:-257px;--u:-259px;--v:-3px;transform-origin:436px 152px;animation-delay:0.17s,3.34s"/>
+<circle class="p" cx="444" cy="152" r="2.7" style="--c:#a074f8;--x:-202px;--y:241px;--u:-127px;--v:-10px;transform-origin:444px 152px;animation-delay:0.22s,3.35s"/>
+<circle class="p" cx="468" cy="152" r="2.7" style="--c:#a276f8;--x:318px;--y:-242px;--u:-178px;--v:-42px;transform-origin:468px 152px;animation-delay:0.62s,3.40s"/>
+<circle class="p" cx="476" cy="152" r="2.7" style="--c:#a378f8;--x:379px;--y:-81px;--u:-308px;--v:11px;transform-origin:476px 152px;animation-delay:0.29s,3.42s"/>
+<circle class="p" cx="484" cy="152" r="2.7" style="--c:#a478f9;--x:-703px;--y:-32px;--u:-321px;--v:-61px;transform-origin:484px 152px;animation-delay:0.32s,3.44s"/>
+<circle class="p" cx="492" cy="152" r="2.7" style="--c:#a57af9;--x:467px;--y:9px;--u:-309px;--v:-35px;transform-origin:492px 152px;animation-delay:0.49s,3.45s"/>
+<circle class="p" cx="500" cy="152" r="2.7" style="--c:#a67af9;--x:-534px;--y:55px;--u:-241px;--v:-34px;transform-origin:500px 152px;animation-delay:0.39s,3.47s"/>
+<circle class="p" cx="508" cy="152" r="2.7" style="--c:#a77cf9;--x:277px;--y:-402px;--u:-352px;--v:-6px;transform-origin:508px 152px;animation-delay:0.58s,3.49s"/>
+<circle class="p" cx="516" cy="152" r="2.7" style="--c:#a77cf9;--x:412px;--y:342px;--u:-147px;--v:-29px;transform-origin:516px 152px;animation-delay:0.56s,3.50s"/>
+<circle class="p" cx="524" cy="152" r="2.7" style="--c:#a87ef9;--x:142px;--y:-434px;--u:-365px;--v:-86px;transform-origin:524px 152px;animation-delay:0.23s,3.52s"/>
+<circle class="p" cx="532" cy="152" r="2.7" style="--c:#a97ef9;--x:514px;--y:-50px;--u:-223px;--v:-39px;transform-origin:532px 152px;animation-delay:0.36s,3.53s"/>
+<circle class="p" cx="556" cy="152" r="2.7" style="--c:#ac82f9;--x:-40px;--y:-252px;--u:-206px;--v:-56px;transform-origin:556px 152px;animation-delay:0.29s,3.58s"/>
+<circle class="p" cx="564" cy="152" r="2.7" style="--c:#ad82fa;--x:-426px;--y:132px;--u:-132px;--v:-51px;transform-origin:564px 152px;animation-delay:0.62s,3.60s"/>
+<circle class="p" cx="572" cy="152" r="2.7" style="--c:#ae84fa;--x:-29px;--y:235px;--u:-229px;--v:-99px;transform-origin:572px 152px;animation-delay:0.48s,3.62s"/>
+<circle class="p" cx="580" cy="152" r="2.7" style="--c:#ae84fa;--x:-494px;--y:-293px;--u:-310px;--v:-99px;transform-origin:580px 152px;animation-delay:0.29s,3.63s"/>
+<circle class="p" cx="588" cy="152" r="2.7" style="--c:#af86fa;--x:25px;--y:-444px;--u:-209px;--v:-127px;transform-origin:588px 152px;animation-delay:0.35s,3.65s"/>
+<circle class="p" cx="596" cy="152" r="2.7" style="--c:#b086fa;--x:-434px;--y:197px;--u:-81px;--v:-62px;transform-origin:596px 152px;animation-delay:0.31s,3.67s"/>
+<circle class="p" cx="604" cy="152" r="2.7" style="--c:#b188fa;--x:-367px;--y:-243px;--u:-63px;--v:-182px;transform-origin:604px 152px;animation-delay:0.64s,3.68s"/>
+<circle class="p" cx="612" cy="152" r="2.7" style="--c:#b288fa;--x:475px;--y:-96px;--u:18px;--v:-161px;transform-origin:612px 152px;animation-delay:0.39s,3.70s"/>
+<circle class="p" cx="620" cy="152" r="2.7" style="--c:#b38afa;--x:317px;--y:375px;--u:138px;--v:-174px;transform-origin:620px 152px;animation-delay:0.56s,3.71s"/>
+<circle class="p" cx="628" cy="152" r="2.7" style="--c:#b48afa;--x:367px;--y:-373px;--u:267px;--v:-164px;transform-origin:628px 152px;animation-delay:0.33s,3.73s"/>
+<circle class="p" cx="636" cy="152" r="2.7" style="--c:#b58cfa;--x:-317px;--y:-316px;--u:146px;--v:-104px;transform-origin:636px 152px;animation-delay:0.62s,3.75s"/>
+<circle class="p" cx="644" cy="152" r="2.7" style="--c:#b58cfa;--x:-744px;--y:-51px;--u:330px;--v:-115px;transform-origin:644px 152px;animation-delay:0.42s,3.76s"/>
+<circle class="p" cx="676" cy="152" r="2.7" style="--c:#b990fb;--x:-511px;--y:-336px;--u:150px;--v:-5px;transform-origin:676px 152px;animation-delay:0.36s,3.83s"/>
+<circle class="p" cx="684" cy="152" r="2.7" style="--c:#ba92fb;--x:-248px;--y:-232px;--u:308px;--v:-77px;transform-origin:684px 152px;animation-delay:0.66s,3.85s"/>
+<circle class="p" cx="692" cy="152" r="2.7" style="--c:#bb92fb;--x:-675px;--y:-189px;--u:256px;--v:8px;transform-origin:692px 152px;animation-delay:0.35s,3.86s"/>
+<circle class="p" cx="700" cy="152" r="2.7" style="--c:#bc94fb;--x:-303px;--y:210px;--u:367px;--v:-18px;transform-origin:700px 152px;animation-delay:0.75s,3.88s"/>
+<circle class="p" cx="708" cy="152" r="2.7" style="--c:#bc94fb;--x:-688px;--y:-197px;--u:176px;--v:-5px;transform-origin:708px 152px;animation-delay:0.54s,3.89s"/>
+<circle class="p" cx="716" cy="152" r="2.7" style="--c:#bd96fb;--x:724px;--y:65px;--u:150px;--v:-51px;transform-origin:716px 152px;animation-delay:0.64s,3.91s"/>
+<circle class="p" cx="724" cy="152" r="2.7" style="--c:#be96fb;--x:255px;--y:247px;--u:307px;--v:-65px;transform-origin:724px 152px;animation-delay:0.80s,3.93s"/>
+<circle class="p" cx="732" cy="152" r="2.7" style="--c:#bf98fb;--x:-35px;--y:-272px;--u:349px;--v:-33px;transform-origin:732px 152px;animation-delay:0.46s,3.94s"/>
+<circle class="p" cx="740" cy="152" r="2.7" style="--c:#c098fc;--x:-502px;--y:101px;--u:136px;--v:-32px;transform-origin:740px 152px;animation-delay:0.58s,3.96s"/>
+<circle class="p" cx="748" cy="152" r="2.7" style="--c:#c19afc;--x:-613px;--y:-202px;--u:135px;--v:18px;transform-origin:748px 152px;animation-delay:0.62s,3.98s"/>
+<circle class="p" cx="756" cy="152" r="2.7" style="--c:#c29afc;--x:68px;--y:261px;--u:296px;--v:-31px;transform-origin:756px 152px;animation-delay:0.83s,3.99s"/>
+<circle class="p" cx="764" cy="152" r="2.7" style="--c:#c39cfc;--x:655px;--y:42px;--u:313px;--v:-14px;transform-origin:764px 152px;animation-delay:0.38s,4.01s"/>
+<circle class="p" cx="772" cy="152" r="2.7" style="--c:#c39cfc;--x:396px;--y:-41px;--u:218px;--v:12px;transform-origin:772px 152px;animation-delay:0.72s,4.03s"/>
+<circle class="p" cx="780" cy="152" r="2.7" style="--c:#c49efc;--x:347px;--y:-288px;--u:361px;--v:-32px;transform-origin:780px 152px;animation-delay:0.65s,4.04s"/>
+<circle class="p" cx="788" cy="152" r="2.7" style="--c:#c59efc;--x:-202px;--y:218px;--u:290px;--v:11px;transform-origin:788px 152px;animation-delay:0.71s,4.06s"/>
+<circle class="p" cx="796" cy="152" r="2.7" style="--c:#c6a0fc;--x:427px;--y:17px;--u:170px;--v:-35px;transform-origin:796px 152px;animation-delay:0.72s,4.07s"/>
+<circle class="p" cx="820" cy="152" r="2.7" style="--c:#c9a2fc;--x:87px;--y:307px;--u:274px;--v:-16px;transform-origin:820px 152px;animation-delay:0.42s,4.12s"/>
+<circle class="p" cx="828" cy="152" r="2.7" style="--c:#caa4fc;--x:802px;--y:-55px;--u:179px;--v:2px;transform-origin:828px 152px;animation-delay:0.87s,4.14s"/>
+<circle class="p" cx="836" cy="152" r="2.7" style="--c:#caa4fd;--x:-469px;--y:-253px;--u:296px;--v:-48px;transform-origin:836px 152px;animation-delay:0.47s,4.16s"/>
+<circle class="p" cx="844" cy="152" r="2.7" style="--c:#cba6fd;--x:482px;--y:23px;--u:118px;--v:-19px;transform-origin:844px 152px;animation-delay:0.50s,4.17s"/>
+<circle class="p" cx="852" cy="152" r="2.7" style="--c:#cca6fd;--x:745px;--y:163px;--u:392px;--v:-50px;transform-origin:852px 152px;animation-delay:0.72s,4.19s"/>
+<circle class="p" cx="860" cy="152" r="2.7" style="--c:#cda8fd;--x:522px;--y:-131px;--u:293px;--v:22px;transform-origin:860px 152px;animation-delay:0.72s,4.21s"/>
+<circle class="p" cx="916" cy="152" r="2.7" style="--c:#d3aefe;--x:-106px;--y:383px;--u:300px;--v:-15px;transform-origin:916px 152px;animation-delay:0.82s,4.32s"/>
+<circle class="p" cx="924" cy="152" r="2.7" style="--c:#d4b0fe;--x:98px;--y:298px;--u:261px;--v:22px;transform-origin:924px 152px;animation-delay:0.63s,4.34s"/>
+<circle class="p" cx="932" cy="152" r="2.7" style="--c:#d5b0fe;--x:-733px;--y:56px;--u:134px;--v:-30px;transform-origin:932px 152px;animation-delay:0.75s,4.35s"/>
+<circle class="p" cx="940" cy="152" r="2.7" style="--c:#d6b2fe;--x:544px;--y:-58px;--u:334px;--v:24px;transform-origin:940px 152px;animation-delay:0.65s,4.37s"/>
+<circle class="p" cx="948" cy="152" r="2.7" style="--c:#d7b2fe;--x:-228px;--y:244px;--u:328px;--v:-47px;transform-origin:948px 152px;animation-delay:0.50s,4.39s"/>
+<circle class="p" cx="256" cy="160" r="2.7" style="--c:#8b5cf6;--x:-614px;--y:-112px;--u:-211px;--v:-2px;transform-origin:256px 160px;animation-delay:0.42s,2.97s"/>
+<circle class="p" cx="264" cy="160" r="2.7" style="--c:#8c5df6;--x:-435px;--y:312px;--u:-226px;--v:10px;transform-origin:264px 160px;animation-delay:0.47s,2.99s"/>
+<circle class="p" cx="272" cy="160" r="2.7" style="--c:#8d5ef6;--x:-584px;--y:185px;--u:-197px;--v:6px;transform-origin:272px 160px;animation-delay:0.15s,3.00s"/>
+<circle class="p" cx="280" cy="160" r="2.7" style="--c:#8e5ff6;--x:224px;--y:-197px;--u:-312px;--v:34px;transform-origin:280px 160px;animation-delay:0.15s,3.02s"/>
+<circle class="p" cx="288" cy="160" r="2.7" style="--c:#8e60f6;--x:-449px;--y:-265px;--u:-316px;--v:-37px;transform-origin:288px 160px;animation-delay:0.23s,3.04s"/>
+<circle class="p" cx="296" cy="160" r="2.7" style="--c:#8f61f6;--x:-411px;--y:-73px;--u:-196px;--v:-32px;transform-origin:296px 160px;animation-delay:0.45s,3.05s"/>
+<circle class="p" cx="304" cy="160" r="2.7" style="--c:#9062f7;--x:-120px;--y:353px;--u:-138px;--v:12px;transform-origin:304px 160px;animation-delay:0.18s,3.07s"/>
+<circle class="p" cx="312" cy="160" r="2.7" style="--c:#9163f7;--x:-322px;--y:235px;--u:-259px;--v:7px;transform-origin:312px 160px;animation-delay:0.04s,3.08s"/>
+<circle class="p" cx="320" cy="160" r="2.7" style="--c:#9264f7;--x:-22px;--y:-448px;--u:-247px;--v:-2px;transform-origin:320px 160px;animation-delay:0.45s,3.10s"/>
+<circle class="p" cx="328" cy="160" r="2.7" style="--c:#9365f7;--x:-502px;--y:118px;--u:-170px;--v:-18px;transform-origin:328px 160px;animation-delay:0.54s,3.12s"/>
+<circle class="p" cx="360" cy="160" r="2.7" style="--c:#9669f7;--x:-379px;--y:-168px;--u:-180px;--v:26px;transform-origin:360px 160px;animation-delay:0.55s,3.18s"/>
+<circle class="p" cx="368" cy="160" r="2.7" style="--c:#976af7;--x:487px;--y:43px;--u:-371px;--v:-5px;transform-origin:368px 160px;animation-delay:0.24s,3.20s"/>
+<circle class="p" cx="376" cy="160" r="2.7" style="--c:#986bf7;--x:-417px;--y:-215px;--u:-320px;--v:-14px;transform-origin:376px 160px;animation-delay:0.32s,3.22s"/>
+<circle class="p" cx="384" cy="160" r="2.7" style="--c:#996cf7;--x:655px;--y:94px;--u:-288px;--v:-41px;transform-origin:384px 160px;animation-delay:0.21s,3.23s"/>
+<circle class="p" cx="392" cy="160" r="2.7" style="--c:#9a6df8;--x:-506px;--y:178px;--u:-261px;--v:-35px;transform-origin:392px 160px;animation-delay:0.19s,3.25s"/>
+<circle class="p" cx="416" cy="160" r="2.7" style="--c:#9c70f8;--x:-490px;--y:145px;--u:-292px;--v:-2px;transform-origin:416px 160px;animation-delay:0.46s,3.30s"/>
+<circle class="p" cx="424" cy="160" r="2.7" style="--c:#9d71f8;--x:-9px;--y:-231px;--u:-238px;--v:-41px;transform-origin:424px 160px;animation-delay:0.27s,3.31s"/>
+<circle class="p" cx="432" cy="160" r="2.7" style="--c:#9e72f8;--x:301px;--y:328px;--u:-223px;--v:28px;transform-origin:432px 160px;animation-delay:0.38s,3.33s"/>
+<circle class="p" cx="440" cy="160" r="2.7" style="--c:#9f73f8;--x:647px;--y:-65px;--u:-240px;--v:-32px;transform-origin:440px 160px;animation-delay:0.58s,3.35s"/>
+<circle class="p" cx="448" cy="160" r="2.7" style="--c:#a074f8;--x:-346px;--y:117px;--u:-307px;--v:-4px;transform-origin:448px 160px;animation-delay:0.45s,3.36s"/>
+<circle class="p" cx="472" cy="160" r="2.7" style="--c:#a377f8;--x:-116px;--y:-371px;--u:-182px;--v:11px;transform-origin:472px 160px;animation-delay:0.43s,3.41s"/>
+<circle class="p" cx="480" cy="160" r="2.7" style="--c:#a478f9;--x:481px;--y:-152px;--u:-202px;--v:-45px;transform-origin:480px 160px;animation-delay:0.25s,3.43s"/>
+<circle class="p" cx="488" cy="160" r="2.7" style="--c:#a479f9;--x:75px;--y:-344px;--u:-317px;--v:-15px;transform-origin:488px 160px;animation-delay:0.24s,3.44s"/>
+<circle class="p" cx="496" cy="160" r="2.7" style="--c:#a57af9;--x:205px;--y:336px;--u:-173px;--v:-8px;transform-origin:496px 160px;animation-delay:0.18s,3.46s"/>
+<circle class="p" cx="504" cy="160" r="2.7" style="--c:#a67bf9;--x:708px;--y:202px;--u:-260px;--v:-19px;transform-origin:504px 160px;animation-delay:0.58s,3.48s"/>
+<circle class="p" cx="512" cy="160" r="2.7" style="--c:#a77cf9;--x:-400px;--y:-303px;--u:-306px;--v:-37px;transform-origin:512px 160px;animation-delay:0.32s,3.49s"/>
+<circle class="p" cx="520" cy="160" r="2.7" style="--c:#a87df9;--x:643px;--y:74px;--u:-309px;--v:-57px;transform-origin:520px 160px;animation-delay:0.28s,3.51s"/>
+<circle class="p" cx="528" cy="160" r="2.7" style="--c:#a97ef9;--x:-276px;--y:-150px;--u:-200px;--v:8px;transform-origin:528px 160px;animation-delay:0.22s,3.53s"/>
+<circle class="p" cx="536" cy="160" r="2.7" style="--c:#aa7ff9;--x:457px;--y:90px;--u:-220px;--v:-8px;transform-origin:536px 160px;animation-delay:0.29s,3.54s"/>
+<circle class="p" cx="552" cy="160" r="2.7" style="--c:#ab81f9;--x:761px;--y:16px;--u:-253px;--v:-45px;transform-origin:552px 160px;animation-delay:0.65s,3.58s"/>
+<circle class="p" cx="560" cy="160" r="2.7" style="--c:#ac82f9;--x:406px;--y:-29px;--u:-284px;--v:-28px;transform-origin:560px 160px;animation-delay:0.42s,3.59s"/>
+<circle class="p" cx="568" cy="160" r="2.7" style="--c:#ad83fa;--x:-557px;--y:227px;--u:-113px;--v:-53px;transform-origin:568px 160px;animation-delay:0.31s,3.61s"/>
+<circle class="p" cx="576" cy="160" r="2.7" style="--c:#ae84fa;--x:-278px;--y:145px;--u:-350px;--v:-71px;transform-origin:576px 160px;animation-delay:0.39s,3.62s"/>
+<circle class="p" cx="584" cy="160" r="2.7" style="--c:#af85fa;--x:365px;--y:-210px;--u:-244px;--v:-72px;transform-origin:584px 160px;animation-delay:0.69s,3.64s"/>
+<circle class="p" cx="592" cy="160" r="2.7" style="--c:#b086fa;--x:-519px;--y:-100px;--u:-238px;--v:-84px;transform-origin:592px 160px;animation-delay:0.38s,3.66s"/>
+<circle class="p" cx="600" cy="160" r="2.7" style="--c:#b187fa;--x:725px;--y:64px;--u:-170px;--v:-122px;transform-origin:600px 160px;animation-delay:0.52s,3.67s"/>
+<circle class="p" cx="608" cy="160" r="2.7" style="--c:#b288fa;--x:146px;--y:-334px;--u:24px;--v:-197px;transform-origin:608px 160px;animation-delay:0.43s,3.69s"/>
+<circle class="p" cx="616" cy="160" r="2.7" style="--c:#b289fa;--x:117px;--y:300px;--u:212px;--v:-160px;transform-origin:616px 160px;animation-delay:0.49s,3.71s"/>
+<circle class="p" cx="624" cy="160" r="2.7" style="--c:#b38afa;--x:214px;--y:400px;--u:306px;--v:-55px;transform-origin:624px 160px;animation-delay:0.56s,3.72s"/>
+<circle class="p" cx="632" cy="160" r="2.7" style="--c:#b48bfa;--x:-759px;--y:164px;--u:247px;--v:-59px;transform-origin:632px 160px;animation-delay:0.33s,3.74s"/>
+<circle class="p" cx="640" cy="160" r="2.7" style="--c:#b58cfa;--x:3px;--y:-373px;--u:185px;--v:-9px;transform-origin:640px 160px;animation-delay:0.66s,3.76s"/>
+<circle class="p" cx="648" cy="160" r="2.7" style="--c:#b68dfa;--x:685px;--y:69px;--u:133px;--v:-7px;transform-origin:648px 160px;animation-delay:0.63s,3.77s"/>
+<circle class="p" cx="680" cy="160" r="2.7" style="--c:#b991fb;--x:79px;--y:-261px;--u:215px;--v:-49px;transform-origin:680px 160px;animation-delay:0.76s,3.84s"/>
+<circle class="p" cx="688" cy="160" r="2.7" style="--c:#ba92fb;--x:243px;--y:-369px;--u:203px;--v:-46px;transform-origin:688px 160px;animation-delay:0.45s,3.85s"/>
+<circle class="p" cx="696" cy="160" r="2.7" style="--c:#bb93fb;--x:226px;--y:-279px;--u:252px;--v:-17px;transform-origin:696px 160px;animation-delay:0.63s,3.87s"/>
+<circle class="p" cx="704" cy="160" r="2.7" style="--c:#bc94fb;--x:-525px;--y:-302px;--u:338px;--v:-32px;transform-origin:704px 160px;animation-delay:0.72s,3.89s"/>
+<circle class="p" cx="712" cy="160" r="2.7" style="--c:#bd95fb;--x:-281px;--y:-397px;--u:162px;--v:-11px;transform-origin:712px 160px;animation-delay:0.82s,3.90s"/>
+<circle class="p" cx="720" cy="160" r="2.7" style="--c:#be96fb;--x:-631px;--y:251px;--u:146px;--v:-26px;transform-origin:720px 160px;animation-delay:0.63s,3.92s"/>
+<circle class="p" cx="728" cy="160" r="2.7" style="--c:#bf97fb;--x:130px;--y:366px;--u:245px;--v:-17px;transform-origin:728px 160px;animation-delay:0.71s,3.94s"/>
+<circle class="p" cx="736" cy="160" r="2.7" style="--c:#c098fb;--x:392px;--y:322px;--u:282px;--v:23px;transform-origin:736px 160px;animation-delay:0.62s,3.95s"/>
+<circle class="p" cx="744" cy="160" r="2.7" style="--c:#c099fc;--x:84px;--y:326px;--u:299px;--v:3px;transform-origin:744px 160px;animation-delay:0.63s,3.97s"/>
+<circle class="p" cx="752" cy="160" r="2.7" style="--c:#c19afc;--x:395px;--y:-93px;--u:335px;--v:20px;transform-origin:752px 160px;animation-delay:0.79s,3.98s"/>
+<circle class="p" cx="760" cy="160" r="2.7" style="--c:#c29bfc;--x:-590px;--y:-192px;--u:388px;--v:-51px;transform-origin:760px 160px;animation-delay:0.52s,4.00s"/>
+<circle class="p" cx="768" cy="160" r="2.7" style="--c:#c39cfc;--x:90px;--y:-288px;--u:352px;--v:7px;transform-origin:768px 160px;animation-delay:0.86s,4.02s"/>
+<circle class="p" cx="776" cy="160" r="2.7" style="--c:#c49dfc;--x:-357px;--y:-174px;--u:254px;--v:27px;transform-origin:776px 160px;animation-delay:0.59s,4.03s"/>
+<circle class="p" cx="784" cy="160" r="2.7" style="--c:#c59efc;--x:-323px;--y:279px;--u:332px;--v:0px;transform-origin:784px 160px;animation-delay:0.63s,4.05s"/>
+<circle class="p" cx="792" cy="160" r="2.7" style="--c:#c69ffc;--x:-209px;--y:-232px;--u:329px;--v:13px;transform-origin:792px 160px;animation-delay:0.63s,4.07s"/>
+<circle class="p" cx="824" cy="160" r="2.7" style="--c:#c9a3fc;--x:297px;--y:408px;--u:343px;--v:-35px;transform-origin:824px 160px;animation-delay:0.49s,4.13s"/>
+<circle class="p" cx="832" cy="160" r="2.7" style="--c:#caa4fd;--x:93px;--y:-261px;--u:239px;--v:-32px;transform-origin:832px 160px;animation-delay:0.58s,4.15s"/>
+<circle class="p" cx="840" cy="160" r="2.7" style="--c:#cba5fd;--x:552px;--y:199px;--u:188px;--v:-5px;transform-origin:840px 160px;animation-delay:0.66s,4.16s"/>
+<circle class="p" cx="848" cy="160" r="2.7" style="--c:#cca6fd;--x:-105px;--y:-202px;--u:276px;--v:4px;transform-origin:848px 160px;animation-delay:0.77s,4.18s"/>
+<circle class="p" cx="856" cy="160" r="2.7" style="--c:#cda7fd;--x:462px;--y:283px;--u:260px;--v:4px;transform-origin:856px 160px;animation-delay:0.49s,4.20s"/>
+<circle class="p" cx="912" cy="160" r="2.7" style="--c:#d3aefd;--x:-707px;--y:199px;--u:275px;--v:33px;transform-origin:912px 160px;animation-delay:0.89s,4.31s"/>
+<circle class="p" cx="920" cy="160" r="2.7" style="--c:#d4affe;--x:-391px;--y:144px;--u:267px;--v:-7px;transform-origin:920px 160px;animation-delay:0.49s,4.33s"/>
+<circle class="p" cx="928" cy="160" r="2.7" style="--c:#d4b0fe;--x:408px;--y:-172px;--u:151px;--v:34px;transform-origin:928px 160px;animation-delay:0.56s,4.34s"/>
+<circle class="p" cx="936" cy="160" r="2.7" style="--c:#d5b1fe;--x:-593px;--y:117px;--u:214px;--v:-40px;transform-origin:936px 160px;animation-delay:0.72s,4.36s"/>
+<circle class="p" cx="944" cy="160" r="2.7" style="--c:#d6b2fe;--x:589px;--y:-41px;--u:306px;--v:14px;transform-origin:944px 160px;animation-delay:0.62s,4.38s"/>
+<circle class="p" cx="952" cy="160" r="2.7" style="--c:#d7b3fe;--x:-490px;--y:-348px;--u:280px;--v:-18px;transform-origin:952px 160px;animation-delay:0.67s,4.39s"/>
+<circle class="p" cx="260" cy="168" r="2.7" style="--c:#8b5cf6;--x:425px;--y:150px;--u:-269px;--v:16px;transform-origin:260px 168px;animation-delay:0.33s,2.98s"/>
+<circle class="p" cx="268" cy="168" r="2.7" style="--c:#8c5ef6;--x:625px;--y:184px;--u:-154px;--v:-28px;transform-origin:268px 168px;animation-delay:0.19s,2.99s"/>
+<circle class="p" cx="276" cy="168" r="2.7" style="--c:#8d5ef6;--x:594px;--y:-79px;--u:-340px;--v:-32px;transform-origin:276px 168px;animation-delay:0.37s,3.01s"/>
+<circle class="p" cx="284" cy="168" r="2.7" style="--c:#8e60f6;--x:-241px;--y:333px;--u:-219px;--v:-12px;transform-origin:284px 168px;animation-delay:0.13s,3.03s"/>
+<circle class="p" cx="292" cy="168" r="2.7" style="--c:#8f60f6;--x:514px;--y:326px;--u:-361px;--v:-35px;transform-origin:292px 168px;animation-delay:0.08s,3.04s"/>
+<circle class="p" cx="300" cy="168" r="2.7" style="--c:#9062f6;--x:256px;--y:-408px;--u:-388px;--v:-36px;transform-origin:300px 168px;animation-delay:0.14s,3.06s"/>
+<circle class="p" cx="308" cy="168" r="2.7" style="--c:#9162f7;--x:-621px;--y:180px;--u:-371px;--v:10px;transform-origin:308px 168px;animation-delay:0.11s,3.08s"/>
+<circle class="p" cx="316" cy="168" r="2.7" style="--c:#9264f7;--x:62px;--y:240px;--u:-301px;--v:38px;transform-origin:316px 168px;animation-delay:0.47s,3.09s"/>
+<circle class="p" cx="324" cy="168" r="2.7" style="--c:#9264f7;--x:-472px;--y:34px;--u:-267px;--v:9px;transform-origin:324px 168px;animation-delay:0.47s,3.11s"/>
+<circle class="p" cx="332" cy="168" r="2.7" style="--c:#9366f7;--x:-442px;--y:-17px;--u:-193px;--v:17px;transform-origin:332px 168px;animation-delay:0.50s,3.13s"/>
+<circle class="p" cx="364" cy="168" r="2.7" style="--c:#976af7;--x:354px;--y:81px;--u:-395px;--v:18px;transform-origin:364px 168px;animation-delay:0.27s,3.19s"/>
+<circle class="p" cx="372" cy="168" r="2.7" style="--c:#986af7;--x:734px;--y:11px;--u:-297px;--v:-2px;transform-origin:372px 168px;animation-delay:0.35s,3.21s"/>
+<circle class="p" cx="380" cy="168" r="2.7" style="--c:#996cf7;--x:-565px;--y:-33px;--u:-258px;--v:-28px;transform-origin:380px 168px;animation-delay:0.29s,3.22s"/>
+<circle class="p" cx="388" cy="168" r="2.7" style="--c:#996cf8;--x:-322px;--y:-145px;--u:-317px;--v:-13px;transform-origin:388px 168px;animation-delay:0.42s,3.24s"/>
+<circle class="p" cx="412" cy="168" r="2.7" style="--c:#9c70f8;--x:-519px;--y:-124px;--u:-216px;--v:-29px;transform-origin:412px 168px;animation-delay:0.54s,3.29s"/>
+<circle class="p" cx="420" cy="168" r="2.7" style="--c:#9d70f8;--x:-647px;--y:-69px;--u:-366px;--v:19px;transform-origin:420px 168px;animation-delay:0.46s,3.31s"/>
+<circle class="p" cx="428" cy="168" r="2.7" style="--c:#9e72f8;--x:383px;--y:278px;--u:-238px;--v:-11px;transform-origin:428px 168px;animation-delay:0.24s,3.32s"/>
+<circle class="p" cx="436" cy="168" r="2.7" style="--c:#9f72f8;--x:-462px;--y:98px;--u:-157px;--v:-24px;transform-origin:436px 168px;animation-delay:0.50s,3.34s"/>
+<circle class="p" cx="444" cy="168" r="2.7" style="--c:#a074f8;--x:134px;--y:405px;--u:-321px;--v:14px;transform-origin:444px 168px;animation-delay:0.49s,3.35s"/>
+<circle class="p" cx="468" cy="168" r="2.7" style="--c:#a276f8;--x:84px;--y:317px;--u:-254px;--v:19px;transform-origin:468px 168px;animation-delay:0.61s,3.40s"/>
+<circle class="p" cx="476" cy="168" r="2.7" style="--c:#a378f8;--x:-689px;--y:-169px;--u:-279px;--v:-29px;transform-origin:476px 168px;animation-delay:0.41s,3.42s"/>
+<circle class="p" cx="484" cy="168" r="2.7" style="--c:#a478f9;--x:-748px;--y:-19px;--u:-357px;--v:37px;transform-origin:484px 168px;animation-delay:0.42s,3.44s"/>
+<circle class="p" cx="492" cy="168" r="2.7" style="--c:#a57af9;--x:-660px;--y:93px;--u:-233px;--v:-25px;transform-origin:492px 168px;animation-delay:0.41s,3.45s"/>
+<circle class="p" cx="500" cy="168" r="2.7" style="--c:#a67af9;--x:454px;--y:165px;--u:-296px;--v:-36px;transform-origin:500px 168px;animation-delay:0.19s,3.47s"/>
+<circle class="p" cx="508" cy="168" r="2.7" style="--c:#a77cf9;--x:-238px;--y:-420px;--u:-281px;--v:-29px;transform-origin:508px 168px;animation-delay:0.63s,3.49s"/>
+<circle class="p" cx="548" cy="168" r="2.7" style="--c:#ab80f9;--x:694px;--y:235px;--u:-219px;--v:18px;transform-origin:548px 168px;animation-delay:0.38s,3.57s"/>
+<circle class="p" cx="556" cy="168" r="2.7" style="--c:#ac82f9;--x:-503px;--y:306px;--u:-314px;--v:-39px;transform-origin:556px 168px;animation-delay:0.34s,3.58s"/>
+<circle class="p" cx="564" cy="168" r="2.7" style="--c:#ad82fa;--x:41px;--y:332px;--u:-277px;--v:-1px;transform-origin:564px 168px;animation-delay:0.63s,3.60s"/>
+<circle class="p" cx="572" cy="168" r="2.7" style="--c:#ae84fa;--x:-325px;--y:235px;--u:-210px;--v:-37px;transform-origin:572px 168px;animation-delay:0.68s,3.62s"/>
+<circle class="p" cx="580" cy="168" r="2.7" style="--c:#ae84fa;--x:25px;--y:294px;--u:-345px;--v:39px;transform-origin:580px 168px;animation-delay:0.45s,3.63s"/>
+<circle class="p" cx="588" cy="168" r="2.7" style="--c:#af86fa;--x:152px;--y:-316px;--u:-177px;--v:-28px;transform-origin:588px 168px;animation-delay:0.70s,3.65s"/>
+<circle class="p" cx="620" cy="168" r="2.7" style="--c:#b38afa;--x:473px;--y:-264px;--u:348px;--v:-20px;transform-origin:620px 168px;animation-delay:0.76s,3.71s"/>
+<circle class="p" cx="628" cy="168" r="2.7" style="--c:#b48afa;--x:36px;--y:-273px;--u:209px;--v:40px;transform-origin:628px 168px;animation-delay:0.51s,3.73s"/>
+<circle class="p" cx="636" cy="168" r="2.7" style="--c:#b58cfa;--x:-392px;--y:22px;--u:307px;--v:10px;transform-origin:636px 168px;animation-delay:0.59s,3.75s"/>
+<circle class="p" cx="644" cy="168" r="2.7" style="--c:#b58cfa;--x:-608px;--y:-243px;--u:388px;--v:-4px;transform-origin:644px 168px;animation-delay:0.39s,3.76s"/>
+<circle class="p" cx="652" cy="168" r="2.7" style="--c:#b68efa;--x:586px;--y:-87px;--u:229px;--v:-15px;transform-origin:652px 168px;animation-delay:0.35s,3.78s"/>
+<circle class="p" cx="676" cy="168" r="2.7" style="--c:#b990fb;--x:-335px;--y:-184px;--u:355px;--v:-13px;transform-origin:676px 168px;animation-delay:0.53s,3.83s"/>
+<circle class="p" cx="684" cy="168" r="2.7" style="--c:#ba92fb;--x:479px;--y:-109px;--u:219px;--v:-22px;transform-origin:684px 168px;animation-delay:0.43s,3.85s"/>
+<circle class="p" cx="692" cy="168" r="2.7" style="--c:#bb92fb;--x:462px;--y:-250px;--u:310px;--v:-29px;transform-origin:692px 168px;animation-delay:0.50s,3.86s"/>
+<circle class="p" cx="700" cy="168" r="2.7" style="--c:#bc94fb;--x:752px;--y:174px;--u:232px;--v:7px;transform-origin:700px 168px;animation-delay:0.38s,3.88s"/>
+<circle class="p" cx="708" cy="168" r="2.7" style="--c:#bc94fb;--x:-248px;--y:-408px;--u:324px;--v:-24px;transform-origin:708px 168px;animation-delay:0.53s,3.89s"/>
+<circle class="p" cx="716" cy="168" r="2.7" style="--c:#bd96fb;--x:-381px;--y:-102px;--u:353px;--v:-21px;transform-origin:716px 168px;animation-delay:0.73s,3.91s"/>
+<circle class="p" cx="724" cy="168" r="2.7" style="--c:#be96fb;--x:260px;--y:176px;--u:358px;--v:-11px;transform-origin:724px 168px;animation-delay:0.76s,3.93s"/>
+<circle class="p" cx="732" cy="168" r="2.7" style="--c:#bf98fb;--x:23px;--y:420px;--u:299px;--v:16px;transform-origin:732px 168px;animation-delay:0.67s,3.94s"/>
+<circle class="p" cx="740" cy="168" r="2.7" style="--c:#c098fc;--x:539px;--y:-266px;--u:292px;--v:25px;transform-origin:740px 168px;animation-delay:0.84s,3.96s"/>
+<circle class="p" cx="748" cy="168" r="2.7" style="--c:#c19afc;--x:275px;--y:210px;--u:367px;--v:-8px;transform-origin:748px 168px;animation-delay:0.55s,3.98s"/>
+<circle class="p" cx="756" cy="168" r="2.7" style="--c:#c29afc;--x:110px;--y:-430px;--u:252px;--v:18px;transform-origin:756px 168px;animation-delay:0.48s,3.99s"/>
+<circle class="p" cx="764" cy="168" r="2.7" style="--c:#c39cfc;--x:-603px;--y:-161px;--u:338px;--v:-25px;transform-origin:764px 168px;animation-delay:0.82s,4.01s"/>
+<circle class="p" cx="772" cy="168" r="2.7" style="--c:#c39cfc;--x:-442px;--y:-144px;--u:222px;--v:38px;transform-origin:772px 168px;animation-delay:0.71s,4.03s"/>
+<circle class="p" cx="780" cy="168" r="2.7" style="--c:#c49efc;--x:-141px;--y:-425px;--u:327px;--v:-26px;transform-origin:780px 168px;animation-delay:0.82s,4.04s"/>
+<circle class="p" cx="788" cy="168" r="2.7" style="--c:#c59efc;--x:-684px;--y:-113px;--u:269px;--v:-38px;transform-origin:788px 168px;animation-delay:0.40s,4.06s"/>
+<circle class="p" cx="796" cy="168" r="2.7" style="--c:#c6a0fc;--x:-732px;--y:137px;--u:208px;--v:-32px;transform-origin:796px 168px;animation-delay:0.50s,4.07s"/>
+<circle class="p" cx="820" cy="168" r="2.7" style="--c:#c9a2fc;--x:409px;--y:84px;--u:118px;--v:25px;transform-origin:820px 168px;animation-delay:0.69s,4.12s"/>
+<circle class="p" cx="828" cy="168" r="2.7" style="--c:#caa4fc;--x:-74px;--y:-206px;--u:216px;--v:-39px;transform-origin:828px 168px;animation-delay:0.57s,4.14s"/>
+<circle class="p" cx="836" cy="168" r="2.7" style="--c:#caa4fd;--x:514px;--y:49px;--u:310px;--v:-1px;transform-origin:836px 168px;animation-delay:0.72s,4.16s"/>
+<circle class="p" cx="844" cy="168" r="2.7" style="--c:#cba6fd;--x:142px;--y:-239px;--u:371px;--v:-33px;transform-origin:844px 168px;animation-delay:0.72s,4.17s"/>
+<circle class="p" cx="852" cy="168" r="2.7" style="--c:#cca6fd;--x:132px;--y:-442px;--u:271px;--v:30px;transform-origin:852px 168px;animation-delay:0.44s,4.19s"/>
+<circle class="p" cx="860" cy="168" r="2.7" style="--c:#cda8fd;--x:-272px;--y:335px;--u:208px;--v:17px;transform-origin:860px 168px;animation-delay:0.85s,4.21s"/>
+<circle class="p" cx="916" cy="168" r="2.7" style="--c:#d3aefe;--x:215px;--y:178px;--u:193px;--v:27px;transform-origin:916px 168px;animation-delay:0.65s,4.32s"/>
+<circle class="p" cx="924" cy="168" r="2.7" style="--c:#d4b0fe;--x:-343px;--y:223px;--u:333px;--v:-28px;transform-origin:924px 168px;animation-delay:0.97s,4.34s"/>
+<circle class="p" cx="932" cy="168" r="2.7" style="--c:#d5b0fe;--x:-429px;--y:-120px;--u:314px;--v:-2px;transform-origin:932px 168px;animation-delay:0.50s,4.35s"/>
+<circle class="p" cx="940" cy="168" r="2.7" style="--c:#d6b2fe;--x:-401px;--y:-293px;--u:288px;--v:5px;transform-origin:940px 168px;animation-delay:0.67s,4.37s"/>
+<circle class="p" cx="948" cy="168" r="2.7" style="--c:#d7b2fe;--x:-492px;--y:-51px;--u:205px;--v:-32px;transform-origin:948px 168px;animation-delay:0.90s,4.39s"/>
+<circle class="p" cx="256" cy="176" r="2.7" style="--c:#8b5cf6;--x:442px;--y:-36px;--u:-299px;--v:43px;transform-origin:256px 176px;animation-delay:0.47s,2.97s"/>
+<circle class="p" cx="264" cy="176" r="2.7" style="--c:#8c5df6;--x:-307px;--y:-168px;--u:-294px;--v:27px;transform-origin:264px 176px;animation-delay:0.14s,2.99s"/>
+<circle class="p" cx="272" cy="176" r="2.7" style="--c:#8d5ef6;--x:-554px;--y:-240px;--u:-327px;--v:34px;transform-origin:272px 176px;animation-delay:0.40s,3.00s"/>
+<circle class="p" cx="280" cy="176" r="2.7" style="--c:#8e5ff6;--x:-526px;--y:-52px;--u:-315px;--v:34px;transform-origin:280px 176px;animation-delay:0.12s,3.02s"/>
+<circle class="p" cx="288" cy="176" r="2.7" style="--c:#8e60f6;--x:662px;--y:-223px;--u:-256px;--v:27px;transform-origin:288px 176px;animation-delay:0.04s,3.04s"/>
+<circle class="p" cx="296" cy="176" r="2.7" style="--c:#8f61f6;--x:-207px;--y:-180px;--u:-300px;--v:20px;transform-origin:296px 176px;animation-delay:0.20s,3.05s"/>
+<circle class="p" cx="304" cy="176" r="2.7" style="--c:#9062f7;--x:75px;--y:297px;--u:-368px;--v:19px;transform-origin:304px 176px;animation-delay:0.46s,3.07s"/>
+<circle class="p" cx="312" cy="176" r="2.7" style="--c:#9163f7;--x:382px;--y:41px;--u:-331px;--v:-6px;transform-origin:312px 176px;animation-delay:0.20s,3.08s"/>
+<circle class="p" cx="320" cy="176" r="2.7" style="--c:#9264f7;--x:-449px;--y:125px;--u:-351px;--v:45px;transform-origin:320px 176px;animation-delay:0.44s,3.10s"/>
+<circle class="p" cx="328" cy="176" r="2.7" style="--c:#9365f7;--x:-783px;--y:62px;--u:-288px;--v:-23px;transform-origin:328px 176px;animation-delay:0.20s,3.12s"/>
+<circle class="p" cx="360" cy="176" r="2.7" style="--c:#9669f7;--x:324px;--y:111px;--u:-369px;--v:-7px;transform-origin:360px 176px;animation-delay:0.38s,3.18s"/>
+<circle class="p" cx="368" cy="176" r="2.7" style="--c:#976af7;--x:456px;--y:-70px;--u:-130px;--v:32px;transform-origin:368px 176px;animation-delay:0.45s,3.20s"/>
+<circle class="p" cx="376" cy="176" r="2.7" style="--c:#986bf7;--x:690px;--y:113px;--u:-250px;--v:-23px;transform-origin:376px 176px;animation-delay:0.55s,3.22s"/>
+<circle class="p" cx="384" cy="176" r="2.7" style="--c:#996cf7;--x:-291px;--y:-371px;--u:-143px;--v:-25px;transform-origin:384px 176px;animation-delay:0.24s,3.23s"/>
+<circle class="p" cx="392" cy="176" r="2.7" style="--c:#9a6df8;--x:-535px;--y:-5px;--u:-323px;--v:0px;transform-origin:392px 176px;animation-delay:0.30s,3.25s"/>
+<circle class="p" cx="408" cy="176" r="2.7" style="--c:#9c6ff8;--x:-422px;--y:-288px;--u:-248px;--v:38px;transform-origin:408px 176px;animation-delay:0.40s,3.28s"/>
+<circle class="p" cx="416" cy="176" r="2.7" style="--c:#9c70f8;--x:197px;--y:344px;--u:-173px;--v:12px;transform-origin:416px 176px;animation-delay:0.40s,3.30s"/>
+<circle class="p" cx="424" cy="176" r="2.7" style="--c:#9d71f8;--x:-223px;--y:-365px;--u:-120px;--v:-30px;transform-origin:424px 176px;animation-delay:0.17s,3.31s"/>
+<circle class="p" cx="432" cy="176" r="2.7" style="--c:#9e72f8;--x:778px;--y:-118px;--u:-306px;--v:-14px;transform-origin:432px 176px;animation-delay:0.40s,3.33s"/>
+<circle class="p" cx="440" cy="176" r="2.7" style="--c:#9f73f8;--x:-415px;--y:-253px;--u:-376px;--v:40px;transform-origin:440px 176px;animation-delay:0.61s,3.35s"/>
+<circle class="p" cx="472" cy="176" r="2.7" style="--c:#a377f8;--x:714px;--y:207px;--u:-306px;--v:-8px;transform-origin:472px 176px;animation-delay:0.19s,3.41s"/>
+<circle class="p" cx="480" cy="176" r="2.7" style="--c:#a478f9;--x:-111px;--y:-204px;--u:-167px;--v:-15px;transform-origin:480px 176px;animation-delay:0.18s,3.43s"/>
+<circle class="p" cx="488" cy="176" r="2.7" style="--c:#a479f9;--x:196px;--y:-426px;--u:-218px;--v:-27px;transform-origin:488px 176px;animation-delay:0.39s,3.44s"/>
+<circle class="p" cx="496" cy="176" r="2.7" style="--c:#a57af9;--x:-105px;--y:283px;--u:-198px;--v:32px;transform-origin:496px 176px;animation-delay:0.30s,3.46s"/>
+<circle class="p" cx="504" cy="176" r="2.7" style="--c:#a67bf9;--x:-545px;--y:160px;--u:-259px;--v:33px;transform-origin:504px 176px;animation-delay:0.62s,3.48s"/>
+<circle class="p" cx="552" cy="176" r="2.7" style="--c:#ab81f9;--x:257px;--y:-402px;--u:-310px;--v:29px;transform-origin:552px 176px;animation-delay:0.70s,3.58s"/>
+<circle class="p" cx="560" cy="176" r="2.7" style="--c:#ac82f9;--x:-243px;--y:-362px;--u:-347px;--v:57px;transform-origin:560px 176px;animation-delay:0.26s,3.59s"/>
+<circle class="p" cx="568" cy="176" r="2.7" style="--c:#ad83fa;--x:-286px;--y:-149px;--u:-313px;--v:48px;transform-origin:568px 176px;animation-delay:0.56s,3.61s"/>
+<circle class="p" cx="576" cy="176" r="2.7" style="--c:#ae84fa;--x:-630px;--y:131px;--u:-236px;--v:40px;transform-origin:576px 176px;animation-delay:0.55s,3.62s"/>
+<circle class="p" cx="584" cy="176" r="2.7" style="--c:#af85fa;--x:-522px;--y:54px;--u:-267px;--v:86px;transform-origin:584px 176px;animation-delay:0.63s,3.64s"/>
+<circle class="p" cx="616" cy="176" r="2.7" style="--c:#b289fa;--x:366px;--y:-216px;--u:148px;--v:58px;transform-origin:616px 176px;animation-delay:0.59s,3.71s"/>
+<circle class="p" cx="624" cy="176" r="2.7" style="--c:#b38afa;--x:190px;--y:-201px;--u:310px;--v:138px;transform-origin:624px 176px;animation-delay:0.64s,3.72s"/>
+<circle class="p" cx="632" cy="176" r="2.7" style="--c:#b48bfa;--x:-58px;--y:411px;--u:316px;--v:84px;transform-origin:632px 176px;animation-delay:0.55s,3.74s"/>
+<circle class="p" cx="640" cy="176" r="2.7" style="--c:#b58cfa;--x:409px;--y:-1px;--u:301px;--v:31px;transform-origin:640px 176px;animation-delay:0.36s,3.76s"/>
+<circle class="p" cx="648" cy="176" r="2.7" style="--c:#b68dfa;--x:-450px;--y:278px;--u:186px;--v:-2px;transform-origin:648px 176px;animation-delay:0.75s,3.77s"/>
+<circle class="p" cx="680" cy="176" r="2.7" style="--c:#b991fb;--x:411px;--y:-289px;--u:342px;--v:17px;transform-origin:680px 176px;animation-delay:0.73s,3.84s"/>
+<circle class="p" cx="688" cy="176" r="2.7" style="--c:#ba92fb;--x:-504px;--y:135px;--u:297px;--v:11px;transform-origin:688px 176px;animation-delay:0.64s,3.85s"/>
+<circle class="p" cx="696" cy="176" r="2.7" style="--c:#bb93fb;--x:-508px;--y:-40px;--u:280px;--v:2px;transform-origin:696px 176px;animation-delay:0.54s,3.87s"/>
+<circle class="p" cx="704" cy="176" r="2.7" style="--c:#bc94fb;--x:503px;--y:234px;--u:288px;--v:20px;transform-origin:704px 176px;animation-delay:0.32s,3.89s"/>
+<circle class="p" cx="712" cy="176" r="2.7" style="--c:#bd95fb;--x:406px;--y:239px;--u:307px;--v:18px;transform-origin:712px 176px;animation-delay:0.72s,3.90s"/>
+<circle class="p" cx="720" cy="176" r="2.7" style="--c:#be96fb;--x:-11px;--y:344px;--u:121px;--v:14px;transform-origin:720px 176px;animation-delay:0.48s,3.92s"/>
+<circle class="p" cx="728" cy="176" r="2.7" style="--c:#bf97fb;--x:-753px;--y:-119px;--u:182px;--v:4px;transform-origin:728px 176px;animation-delay:0.60s,3.94s"/>
+<circle class="p" cx="736" cy="176" r="2.7" style="--c:#c098fb;--x:-419px;--y:10px;--u:207px;--v:-9px;transform-origin:736px 176px;animation-delay:0.73s,3.95s"/>
+<circle class="p" cx="744" cy="176" r="2.7" style="--c:#c099fc;--x:611px;--y:-183px;--u:193px;--v:30px;transform-origin:744px 176px;animation-delay:0.83s,3.97s"/>
+<circle class="p" cx="752" cy="176" r="2.7" style="--c:#c19afc;--x:-587px;--y:150px;--u:180px;--v:36px;transform-origin:752px 176px;animation-delay:0.42s,3.98s"/>
+<circle class="p" cx="760" cy="176" r="2.7" style="--c:#c29bfc;--x:-596px;--y:-302px;--u:350px;--v:-22px;transform-origin:760px 176px;animation-delay:0.46s,4.00s"/>
+<circle class="p" cx="768" cy="176" r="2.7" style="--c:#c39cfc;--x:265px;--y:-176px;--u:238px;--v:2px;transform-origin:768px 176px;animation-delay:0.83s,4.02s"/>
+<circle class="p" cx="776" cy="176" r="2.7" style="--c:#c49dfc;--x:-454px;--y:-313px;--u:171px;--v:40px;transform-origin:776px 176px;animation-delay:0.72s,4.03s"/>
+<circle class="p" cx="784" cy="176" r="2.7" style="--c:#c59efc;--x:-753px;--y:176px;--u:147px;--v:-2px;transform-origin:784px 176px;animation-delay:0.44s,4.05s"/>
+<circle class="p" cx="792" cy="176" r="2.7" style="--c:#c69ffc;--x:7px;--y:-211px;--u:172px;--v:9px;transform-origin:792px 176px;animation-delay:0.84s,4.07s"/>
+<circle class="p" cx="824" cy="176" r="2.7" style="--c:#c9a3fc;--x:-143px;--y:278px;--u:230px;--v:-27px;transform-origin:824px 176px;animation-delay:0.83s,4.13s"/>
+<circle class="p" cx="832" cy="176" r="2.7" style="--c:#caa4fd;--x:-349px;--y:-92px;--u:287px;--v:-16px;transform-origin:832px 176px;animation-delay:0.64s,4.15s"/>
+<circle class="p" cx="840" cy="176" r="2.7" style="--c:#cba5fd;--x:210px;--y:-230px;--u:249px;--v:9px;transform-origin:840px 176px;animation-delay:0.79s,4.16s"/>
+<circle class="p" cx="848" cy="176" r="2.7" style="--c:#cca6fd;--x:245px;--y:-202px;--u:202px;--v:16px;transform-origin:848px 176px;animation-delay:0.58s,4.18s"/>
+<circle class="p" cx="856" cy="176" r="2.7" style="--c:#cda7fd;--x:298px;--y:416px;--u:188px;--v:6px;transform-origin:856px 176px;animation-delay:0.47s,4.20s"/>
+<circle class="p" cx="912" cy="176" r="2.7" style="--c:#d3aefd;--x:-501px;--y:247px;--u:203px;--v:35px;transform-origin:912px 176px;animation-delay:0.81s,4.31s"/>
+<circle class="p" cx="920" cy="176" r="2.7" style="--c:#d4affe;--x:-171px;--y:252px;--u:226px;--v:7px;transform-origin:920px 176px;animation-delay:0.62s,4.33s"/>
+<circle class="p" cx="928" cy="176" r="2.7" style="--c:#d4b0fe;--x:319px;--y:191px;--u:331px;--v:18px;transform-origin:928px 176px;animation-delay:0.83s,4.34s"/>
+<circle class="p" cx="936" cy="176" r="2.7" style="--c:#d5b1fe;--x:498px;--y:337px;--u:218px;--v:20px;transform-origin:936px 176px;animation-delay:0.81s,4.36s"/>
+<circle class="p" cx="944" cy="176" r="2.7" style="--c:#d6b2fe;--x:-50px;--y:-209px;--u:192px;--v:28px;transform-origin:944px 176px;animation-delay:0.51s,4.38s"/>
+<circle class="p" cx="260" cy="184" r="2.7" style="--c:#8b5cf6;--x:108px;--y:310px;--u:-211px;--v:44px;transform-origin:260px 184px;animation-delay:0.31s,2.98s"/>
+<circle class="p" cx="268" cy="184" r="2.7" style="--c:#8c5ef6;--x:-582px;--y:214px;--u:-212px;--v:-19px;transform-origin:268px 184px;animation-delay:0.44s,2.99s"/>
+<circle class="p" cx="276" cy="184" r="2.7" style="--c:#8d5ef6;--x:312px;--y:171px;--u:-326px;--v:12px;transform-origin:276px 184px;animation-delay:0.02s,3.01s"/>
+<circle class="p" cx="284" cy="184" r="2.7" style="--c:#8e60f6;--x:-126px;--y:-381px;--u:-202px;--v:24px;transform-origin:284px 184px;animation-delay:0.39s,3.03s"/>
+<circle class="p" cx="292" cy="184" r="2.7" style="--c:#8f60f6;--x:197px;--y:-320px;--u:-156px;--v:24px;transform-origin:292px 184px;animation-delay:0.28s,3.04s"/>
+<circle class="p" cx="364" cy="184" r="2.7" style="--c:#976af7;--x:-458px;--y:55px;--u:-198px;--v:-15px;transform-origin:364px 184px;animation-delay:0.49s,3.19s"/>
+<circle class="p" cx="372" cy="184" r="2.7" style="--c:#986af7;--x:-156px;--y:-304px;--u:-212px;--v:45px;transform-origin:372px 184px;animation-delay:0.15s,3.21s"/>
+<circle class="p" cx="380" cy="184" r="2.7" style="--c:#996cf7;--x:308px;--y:268px;--u:-291px;--v:40px;transform-origin:380px 184px;animation-delay:0.44s,3.22s"/>
+<circle class="p" cx="388" cy="184" r="2.7" style="--c:#996cf8;--x:-99px;--y:-279px;--u:-197px;--v:-13px;transform-origin:388px 184px;animation-delay:0.57s,3.24s"/>
+<circle class="p" cx="396" cy="184" r="2.7" style="--c:#9a6ef8;--x:-244px;--y:-228px;--u:-387px;--v:-8px;transform-origin:396px 184px;animation-delay:0.24s,3.26s"/>
+<circle class="p" cx="412" cy="184" r="2.7" style="--c:#9c70f8;--x:-386px;--y:-312px;--u:-215px;--v:-15px;transform-origin:412px 184px;animation-delay:0.28s,3.29s"/>
+<circle class="p" cx="420" cy="184" r="2.7" style="--c:#9d70f8;--x:-323px;--y:127px;--u:-211px;--v:-10px;transform-origin:420px 184px;animation-delay:0.44s,3.31s"/>
+<circle class="p" cx="428" cy="184" r="2.7" style="--c:#9e72f8;--x:-407px;--y:-34px;--u:-295px;--v:38px;transform-origin:428px 184px;animation-delay:0.57s,3.32s"/>
+<circle class="p" cx="436" cy="184" r="2.7" style="--c:#9f72f8;--x:400px;--y:-134px;--u:-222px;--v:20px;transform-origin:436px 184px;animation-delay:0.51s,3.34s"/>
+<circle class="p" cx="468" cy="184" r="2.7" style="--c:#a276f8;--x:177px;--y:308px;--u:-301px;--v:58px;transform-origin:468px 184px;animation-delay:0.44s,3.40s"/>
+<circle class="p" cx="476" cy="184" r="2.7" style="--c:#a378f8;--x:-196px;--y:332px;--u:-203px;--v:-11px;transform-origin:476px 184px;animation-delay:0.23s,3.42s"/>
+<circle class="p" cx="484" cy="184" r="2.7" style="--c:#a478f9;--x:-141px;--y:238px;--u:-224px;--v:6px;transform-origin:484px 184px;animation-delay:0.34s,3.44s"/>
+<circle class="p" cx="492" cy="184" r="2.7" style="--c:#a57af9;--x:576px;--y:261px;--u:-313px;--v:28px;transform-origin:492px 184px;animation-delay:0.54s,3.45s"/>
+<circle class="p" cx="500" cy="184" r="2.7" style="--c:#a67af9;--x:342px;--y:162px;--u:-269px;--v:-13px;transform-origin:500px 184px;animation-delay:0.46s,3.47s"/>
+<circle class="p" cx="548" cy="184" r="2.7" style="--c:#ab80f9;--x:-586px;--y:196px;--u:-205px;--v:9px;transform-origin:548px 184px;animation-delay:0.57s,3.57s"/>
+<circle class="p" cx="556" cy="184" r="2.7" style="--c:#ac82f9;--x:-53px;--y:-295px;--u:-319px;--v:22px;transform-origin:556px 184px;animation-delay:0.54s,3.58s"/>
+<circle class="p" cx="564" cy="184" r="2.7" style="--c:#ad82fa;--x:266px;--y:-241px;--u:-222px;--v:28px;transform-origin:564px 184px;animation-delay:0.30s,3.60s"/>
+<circle class="p" cx="572" cy="184" r="2.7" style="--c:#ae84fa;--x:-79px;--y:337px;--u:-219px;--v:67px;transform-origin:572px 184px;animation-delay:0.25s,3.62s"/>
+<circle class="p" cx="580" cy="184" r="2.7" style="--c:#ae84fa;--x:-31px;--y:438px;--u:-176px;--v:111px;transform-origin:580px 184px;animation-delay:0.68s,3.63s"/>
+<circle class="p" cx="620" cy="184" r="2.7" style="--c:#b38afa;--x:-90px;--y:-335px;--u:86px;--v:79px;transform-origin:620px 184px;animation-delay:0.29s,3.71s"/>
+<circle class="p" cx="628" cy="184" r="2.7" style="--c:#b48afa;--x:178px;--y:-366px;--u:168px;--v:50px;transform-origin:628px 184px;animation-delay:0.35s,3.73s"/>
+<circle class="p" cx="636" cy="184" r="2.7" style="--c:#b58cfa;--x:444px;--y:-379px;--u:220px;--v:53px;transform-origin:636px 184px;animation-delay:0.55s,3.75s"/>
+<circle class="p" cx="644" cy="184" r="2.7" style="--c:#b58cfa;--x:488px;--y:254px;--u:155px;--v:77px;transform-origin:644px 184px;animation-delay:0.53s,3.76s"/>
+<circle class="p" cx="652" cy="184" r="2.7" style="--c:#b68efa;--x:312px;--y:-370px;--u:135px;--v:6px;transform-origin:652px 184px;animation-delay:0.39s,3.78s"/>
+<circle class="p" cx="676" cy="184" r="2.7" style="--c:#b990fb;--x:65px;--y:-249px;--u:174px;--v:55px;transform-origin:676px 184px;animation-delay:0.59s,3.83s"/>
+<circle class="p" cx="684" cy="184" r="2.7" style="--c:#ba92fb;--x:213px;--y:261px;--u:379px;--v:15px;transform-origin:684px 184px;animation-delay:0.70s,3.85s"/>
+<circle class="p" cx="692" cy="184" r="2.7" style="--c:#bb92fb;--x:362px;--y:267px;--u:201px;--v:45px;transform-origin:692px 184px;animation-delay:0.41s,3.86s"/>
+<circle class="p" cx="700" cy="184" r="2.7" style="--c:#bc94fb;--x:607px;--y:-170px;--u:271px;--v:-3px;transform-origin:700px 184px;animation-delay:0.76s,3.88s"/>
+<circle class="p" cx="708" cy="184" r="2.7" style="--c:#bc94fb;--x:594px;--y:79px;--u:182px;--v:33px;transform-origin:708px 184px;animation-delay:0.35s,3.89s"/>
+<circle class="p" cx="764" cy="184" r="2.7" style="--c:#c39cfc;--x:269px;--y:-164px;--u:219px;--v:28px;transform-origin:764px 184px;animation-delay:0.85s,4.01s"/>
+<circle class="p" cx="772" cy="184" r="2.7" style="--c:#c39cfc;--x:-636px;--y:-200px;--u:279px;--v:17px;transform-origin:772px 184px;animation-delay:0.50s,4.03s"/>
+<circle class="p" cx="780" cy="184" r="2.7" style="--c:#c49efc;--x:-178px;--y:-265px;--u:149px;--v:33px;transform-origin:780px 184px;animation-delay:0.71s,4.04s"/>
+<circle class="p" cx="788" cy="184" r="2.7" style="--c:#c59efc;--x:281px;--y:260px;--u:327px;--v:19px;transform-origin:788px 184px;animation-delay:0.75s,4.06s"/>
+<circle class="p" cx="796" cy="184" r="2.7" style="--c:#c6a0fc;--x:-556px;--y:-204px;--u:256px;--v:40px;transform-origin:796px 184px;animation-delay:0.78s,4.07s"/>
+<circle class="p" cx="828" cy="184" r="2.7" style="--c:#caa4fc;--x:3px;--y:-414px;--u:204px;--v:15px;transform-origin:828px 184px;animation-delay:0.85s,4.14s"/>
+<circle class="p" cx="836" cy="184" r="2.7" style="--c:#caa4fd;--x:-704px;--y:-197px;--u:317px;--v:30px;transform-origin:836px 184px;animation-delay:0.61s,4.16s"/>
+<circle class="p" cx="844" cy="184" r="2.7" style="--c:#cba6fd;--x:-504px;--y:-283px;--u:212px;--v:46px;transform-origin:844px 184px;animation-delay:0.53s,4.17s"/>
+<circle class="p" cx="852" cy="184" r="2.7" style="--c:#cca6fd;--x:-343px;--y:-353px;--u:331px;--v:8px;transform-origin:852px 184px;animation-delay:0.58s,4.19s"/>
+<circle class="p" cx="860" cy="184" r="2.7" style="--c:#cda8fd;--x:-201px;--y:337px;--u:398px;--v:14px;transform-origin:860px 184px;animation-delay:0.63s,4.21s"/>
+<circle class="p" cx="908" cy="184" r="2.7" style="--c:#d2aefd;--x:-136px;--y:233px;--u:237px;--v:2px;transform-origin:908px 184px;animation-delay:0.70s,4.30s"/>
+<circle class="p" cx="916" cy="184" r="2.7" style="--c:#d3aefe;--x:517px;--y:59px;--u:353px;--v:45px;transform-origin:916px 184px;animation-delay:0.67s,4.32s"/>
+<circle class="p" cx="924" cy="184" r="2.7" style="--c:#d4b0fe;--x:-472px;--y:-64px;--u:202px;--v:-3px;transform-origin:924px 184px;animation-delay:0.92s,4.34s"/>
+<circle class="p" cx="932" cy="184" r="2.7" style="--c:#d5b0fe;--x:-405px;--y:185px;--u:149px;--v:-6px;transform-origin:932px 184px;animation-delay:0.89s,4.35s"/>
+<circle class="p" cx="940" cy="184" r="2.7" style="--c:#d6b2fe;--x:592px;--y:-298px;--u:199px;--v:37px;transform-origin:940px 184px;animation-delay:0.88s,4.37s"/>
+<circle class="p" cx="948" cy="184" r="2.7" style="--c:#d7b2fe;--x:-593px;--y:-258px;--u:363px;--v:-27px;transform-origin:948px 184px;animation-delay:0.92s,4.39s"/>
+<circle class="p" cx="256" cy="192" r="2.7" style="--c:#8b5cf6;--x:388px;--y:163px;--u:-262px;--v:32px;transform-origin:256px 192px;animation-delay:0.34s,2.97s"/>
+<circle class="p" cx="264" cy="192" r="2.7" style="--c:#8c5df6;--x:700px;--y:-38px;--u:-307px;--v:-14px;transform-origin:264px 192px;animation-delay:0.38s,2.99s"/>
+<circle class="p" cx="272" cy="192" r="2.7" style="--c:#8d5ef6;--x:-12px;--y:310px;--u:-276px;--v:-6px;transform-origin:272px 192px;animation-delay:0.16s,3.00s"/>
+<circle class="p" cx="280" cy="192" r="2.7" style="--c:#8e5ff6;--x:-236px;--y:358px;--u:-269px;--v:40px;transform-origin:280px 192px;animation-delay:0.05s,3.02s"/>
+<circle class="p" cx="288" cy="192" r="2.7" style="--c:#8e60f6;--x:-337px;--y:-271px;--u:-344px;--v:46px;transform-origin:288px 192px;animation-delay:0.47s,3.04s"/>
+<circle class="p" cx="368" cy="192" r="2.7" style="--c:#976af7;--x:400px;--y:204px;--u:-213px;--v:-13px;transform-origin:368px 192px;animation-delay:0.38s,3.20s"/>
+<circle class="p" cx="376" cy="192" r="2.7" style="--c:#986bf7;--x:-771px;--y:112px;--u:-294px;--v:53px;transform-origin:376px 192px;animation-delay:0.22s,3.22s"/>
+<circle class="p" cx="384" cy="192" r="2.7" style="--c:#996cf7;--x:299px;--y:399px;--u:-221px;--v:-7px;transform-origin:384px 192px;animation-delay:0.39s,3.23s"/>
+<circle class="p" cx="392" cy="192" r="2.7" style="--c:#9a6df8;--x:652px;--y:-40px;--u:-175px;--v:-23px;transform-origin:392px 192px;animation-delay:0.37s,3.25s"/>
+<circle class="p" cx="408" cy="192" r="2.7" style="--c:#9c6ff8;--x:-349px;--y:126px;--u:-354px;--v:30px;transform-origin:408px 192px;animation-delay:0.60s,3.28s"/>
+<circle class="p" cx="416" cy="192" r="2.7" style="--c:#9c70f8;--x:-496px;--y:329px;--u:-189px;--v:19px;transform-origin:416px 192px;animation-delay:0.14s,3.30s"/>
+<circle class="p" cx="424" cy="192" r="2.7" style="--c:#9d71f8;--x:-757px;--y:-86px;--u:-162px;--v:-18px;transform-origin:424px 192px;animation-delay:0.27s,3.31s"/>
+<circle class="p" cx="432" cy="192" r="2.7" style="--c:#9e72f8;--x:-674px;--y:-48px;--u:-348px;--v:72px;transform-origin:432px 192px;animation-delay:0.51s,3.33s"/>
+<circle class="p" cx="472" cy="192" r="2.7" style="--c:#a377f8;--x:-437px;--y:290px;--u:-171px;--v:23px;transform-origin:472px 192px;animation-delay:0.46s,3.41s"/>
+<circle class="p" cx="480" cy="192" r="2.7" style="--c:#a478f9;--x:501px;--y:-134px;--u:-309px;--v:25px;transform-origin:480px 192px;animation-delay:0.56s,3.43s"/>
+<circle class="p" cx="488" cy="192" r="2.7" style="--c:#a479f9;--x:-423px;--y:41px;--u:-345px;--v:50px;transform-origin:488px 192px;animation-delay:0.37s,3.44s"/>
+<circle class="p" cx="496" cy="192" r="2.7" style="--c:#a57af9;--x:415px;--y:359px;--u:-165px;--v:25px;transform-origin:496px 192px;animation-delay:0.50s,3.46s"/>
+<circle class="p" cx="504" cy="192" r="2.7" style="--c:#a67bf9;--x:324px;--y:-252px;--u:-163px;--v:42px;transform-origin:504px 192px;animation-delay:0.37s,3.48s"/>
+<circle class="p" cx="552" cy="192" r="2.7" style="--c:#ab81f9;--x:282px;--y:-385px;--u:-159px;--v:8px;transform-origin:552px 192px;animation-delay:0.48s,3.58s"/>
+<circle class="p" cx="560" cy="192" r="2.7" style="--c:#ac82f9;--x:-165px;--y:-268px;--u:-266px;--v:128px;transform-origin:560px 192px;animation-delay:0.66s,3.59s"/>
+<circle class="p" cx="568" cy="192" r="2.7" style="--c:#ad83fa;--x:300px;--y:-164px;--u:-218px;--v:129px;transform-origin:568px 192px;animation-delay:0.58s,3.61s"/>
+<circle class="p" cx="576" cy="192" r="2.7" style="--c:#ae84fa;--x:410px;--y:-106px;--u:-128px;--v:96px;transform-origin:576px 192px;animation-delay:0.29s,3.62s"/>
+<circle class="p" cx="584" cy="192" r="2.7" style="--c:#af85fa;--x:-617px;--y:234px;--u:-206px;--v:155px;transform-origin:584px 192px;animation-delay:0.48s,3.64s"/>
+<circle class="p" cx="616" cy="192" r="2.7" style="--c:#b289fa;--x:-395px;--y:358px;--u:70px;--v:225px;transform-origin:616px 192px;animation-delay:0.46s,3.71s"/>
+<circle class="p" cx="624" cy="192" r="2.7" style="--c:#b38afa;--x:455px;--y:-123px;--u:121px;--v:145px;transform-origin:624px 192px;animation-delay:0.29s,3.72s"/>
+<circle class="p" cx="632" cy="192" r="2.7" style="--c:#b48bfa;--x:632px;--y:7px;--u:134px;--v:74px;transform-origin:632px 192px;animation-delay:0.63s,3.74s"/>
+<circle class="p" cx="640" cy="192" r="2.7" style="--c:#b58cfa;--x:149px;--y:-364px;--u:246px;--v:123px;transform-origin:640px 192px;animation-delay:0.70s,3.76s"/>
+<circle class="p" cx="648" cy="192" r="2.7" style="--c:#b68dfa;--x:31px;--y:239px;--u:141px;--v:112px;transform-origin:648px 192px;animation-delay:0.74s,3.77s"/>
+<circle class="p" cx="680" cy="192" r="2.7" style="--c:#b991fb;--x:-371px;--y:189px;--u:310px;--v:56px;transform-origin:680px 192px;animation-delay:0.75s,3.84s"/>
+<circle class="p" cx="688" cy="192" r="2.7" style="--c:#ba92fb;--x:-170px;--y:-384px;--u:274px;--v:66px;transform-origin:688px 192px;animation-delay:0.76s,3.85s"/>
+<circle class="p" cx="696" cy="192" r="2.7" style="--c:#bb93fb;--x:-196px;--y:276px;--u:298px;--v:17px;transform-origin:696px 192px;animation-delay:0.32s,3.87s"/>
+<circle class="p" cx="704" cy="192" r="2.7" style="--c:#bc94fb;--x:-431px;--y:-26px;--u:335px;--v:59px;transform-origin:704px 192px;animation-delay:0.70s,3.89s"/>
+<circle class="p" cx="712" cy="192" r="2.7" style="--c:#bd95fb;--x:-568px;--y:108px;--u:372px;--v:67px;transform-origin:712px 192px;animation-delay:0.34s,3.90s"/>
+<circle class="p" cx="760" cy="192" r="2.7" style="--c:#c29bfc;--x:-569px;--y:-76px;--u:236px;--v:63px;transform-origin:760px 192px;animation-delay:0.84s,4.00s"/>
+<circle class="p" cx="768" cy="192" r="2.7" style="--c:#c39cfc;--x:-472px;--y:-51px;--u:296px;--v:11px;transform-origin:768px 192px;animation-delay:0.85s,4.02s"/>
+<circle class="p" cx="776" cy="192" r="2.7" style="--c:#c49dfc;--x:-613px;--y:-179px;--u:165px;--v:44px;transform-origin:776px 192px;animation-delay:0.50s,4.03s"/>
+<circle class="p" cx="784" cy="192" r="2.7" style="--c:#c59efc;--x:-564px;--y:312px;--u:171px;--v:-12px;transform-origin:784px 192px;animation-delay:0.57s,4.05s"/>
+<circle class="p" cx="792" cy="192" r="2.7" style="--c:#c69ffc;--x:537px;--y:-87px;--u:328px;--v:-8px;transform-origin:792px 192px;animation-delay:0.57s,4.07s"/>
+<circle class="p" cx="824" cy="192" r="2.7" style="--c:#c9a3fc;--x:-656px;--y:-72px;--u:211px;--v:22px;transform-origin:824px 192px;animation-delay:0.62s,4.13s"/>
+<circle class="p" cx="832" cy="192" r="2.7" style="--c:#caa4fd;--x:753px;--y:-81px;--u:262px;--v:31px;transform-origin:832px 192px;animation-delay:0.47s,4.15s"/>
+<circle class="p" cx="840" cy="192" r="2.7" style="--c:#cba5fd;--x:361px;--y:339px;--u:189px;--v:-27px;transform-origin:840px 192px;animation-delay:0.80s,4.16s"/>
+<circle class="p" cx="848" cy="192" r="2.7" style="--c:#cca6fd;--x:177px;--y:-376px;--u:300px;--v:43px;transform-origin:848px 192px;animation-delay:0.84s,4.18s"/>
+<circle class="p" cx="856" cy="192" r="2.7" style="--c:#cda7fd;--x:-208px;--y:383px;--u:164px;--v:19px;transform-origin:856px 192px;animation-delay:0.43s,4.20s"/>
+<circle class="p" cx="864" cy="192" r="2.7" style="--c:#cea8fd;--x:-343px;--y:246px;--u:350px;--v:42px;transform-origin:864px 192px;animation-delay:0.70s,4.21s"/>
+<circle class="p" cx="904" cy="192" r="2.7" style="--c:#d2adfd;--x:-613px;--y:-128px;--u:260px;--v:4px;transform-origin:904px 192px;animation-delay:0.51s,4.30s"/>
+<circle class="p" cx="912" cy="192" r="2.7" style="--c:#d3aefd;--x:-46px;--y:-375px;--u:203px;--v:30px;transform-origin:912px 192px;animation-delay:0.85s,4.31s"/>
+<circle class="p" cx="920" cy="192" r="2.7" style="--c:#d4affe;--x:-418px;--y:348px;--u:257px;--v:11px;transform-origin:920px 192px;animation-delay:0.51s,4.33s"/>
+<circle class="p" cx="928" cy="192" r="2.7" style="--c:#d4b0fe;--x:-272px;--y:244px;--u:392px;--v:47px;transform-origin:928px 192px;animation-delay:0.74s,4.34s"/>
+<circle class="p" cx="936" cy="192" r="2.7" style="--c:#d5b1fe;--x:-4px;--y:303px;--u:237px;--v:46px;transform-origin:936px 192px;animation-delay:0.58s,4.36s"/>
+<circle class="p" cx="944" cy="192" r="2.7" style="--c:#d6b2fe;--x:-131px;--y:400px;--u:286px;--v:31px;transform-origin:944px 192px;animation-delay:0.57s,4.38s"/>
+<circle class="p" cx="260" cy="200" r="2.7" style="--c:#8b5cf6;--x:455px;--y:-191px;--u:-204px;--v:29px;transform-origin:260px 200px;animation-delay:0.27s,2.98s"/>
+<circle class="p" cx="268" cy="200" r="2.7" style="--c:#8c5ef6;--x:727px;--y:70px;--u:-405px;--v:47px;transform-origin:268px 200px;animation-delay:0.11s,2.99s"/>
+<circle class="p" cx="276" cy="200" r="2.7" style="--c:#8d5ef6;--x:-702px;--y:-190px;--u:-357px;--v:28px;transform-origin:276px 200px;animation-delay:0.25s,3.01s"/>
+<circle class="p" cx="284" cy="200" r="2.7" style="--c:#8e60f6;--x:92px;--y:-425px;--u:-165px;--v:-2px;transform-origin:284px 200px;animation-delay:0.46s,3.03s"/>
+<circle class="p" cx="292" cy="200" r="2.7" style="--c:#8f60f6;--x:625px;--y:244px;--u:-370px;--v:32px;transform-origin:292px 200px;animation-delay:0.49s,3.04s"/>
+<circle class="p" cx="300" cy="200" r="2.7" style="--c:#9062f6;--x:-309px;--y:-395px;--u:-315px;--v:41px;transform-origin:300px 200px;animation-delay:0.46s,3.06s"/>
+<circle class="p" cx="308" cy="200" r="2.7" style="--c:#9162f7;--x:325px;--y:320px;--u:-306px;--v:43px;transform-origin:308px 200px;animation-delay:0.27s,3.08s"/>
+<circle class="p" cx="316" cy="200" r="2.7" style="--c:#9264f7;--x:473px;--y:-242px;--u:-168px;--v:3px;transform-origin:316px 200px;animation-delay:0.39s,3.09s"/>
+<circle class="p" cx="324" cy="200" r="2.7" style="--c:#9264f7;--x:238px;--y:-403px;--u:-135px;--v:31px;transform-origin:324px 200px;animation-delay:0.16s,3.11s"/>
+<circle class="p" cx="332" cy="200" r="2.7" style="--c:#9366f7;--x:-48px;--y:-365px;--u:-164px;--v:-8px;transform-origin:332px 200px;animation-delay:0.05s,3.13s"/>
+<circle class="p" cx="372" cy="200" r="2.7" style="--c:#986af7;--x:-545px;--y:64px;--u:-326px;--v:56px;transform-origin:372px 200px;animation-delay:0.10s,3.21s"/>
+<circle class="p" cx="380" cy="200" r="2.7" style="--c:#996cf7;--x:-595px;--y:-121px;--u:-274px;--v:21px;transform-origin:380px 200px;animation-delay:0.33s,3.22s"/>
+<circle class="p" cx="388" cy="200" r="2.7" style="--c:#996cf8;--x:688px;--y:-106px;--u:-380px;--v:7px;transform-origin:388px 200px;animation-delay:0.36s,3.24s"/>
+<circle class="p" cx="396" cy="200" r="2.7" style="--c:#9a6ef8;--x:-390px;--y:-191px;--u:-223px;--v:18px;transform-origin:396px 200px;animation-delay:0.54s,3.26s"/>
+<circle class="p" cx="404" cy="200" r="2.7" style="--c:#9b6ef8;--x:353px;--y:95px;--u:-325px;--v:37px;transform-origin:404px 200px;animation-delay:0.41s,3.27s"/>
+<circle class="p" cx="412" cy="200" r="2.7" style="--c:#9c70f8;--x:160px;--y:-327px;--u:-292px;--v:44px;transform-origin:412px 200px;animation-delay:0.34s,3.29s"/>
+<circle class="p" cx="420" cy="200" r="2.7" style="--c:#9d70f8;--x:-299px;--y:-303px;--u:-212px;--v:23px;transform-origin:420px 200px;animation-delay:0.54s,3.31s"/>
+<circle class="p" cx="428" cy="200" r="2.7" style="--c:#9e72f8;--x:177px;--y:368px;--u:-298px;--v:77px;transform-origin:428px 200px;animation-delay:0.43s,3.32s"/>
+<circle class="p" cx="468" cy="200" r="2.7" style="--c:#a276f8;--x:521px;--y:173px;--u:-328px;--v:26px;transform-origin:468px 200px;animation-delay:0.59s,3.40s"/>
+<circle class="p" cx="476" cy="200" r="2.7" style="--c:#a378f8;--x:417px;--y:-24px;--u:-215px;--v:18px;transform-origin:476px 200px;animation-delay:0.40s,3.42s"/>
+<circle class="p" cx="484" cy="200" r="2.7" style="--c:#a478f9;--x:-468px;--y:-134px;--u:-214px;--v:-4px;transform-origin:484px 200px;animation-delay:0.50s,3.44s"/>
+<circle class="p" cx="492" cy="200" r="2.7" style="--c:#a57af9;--x:52px;--y:-259px;--u:-185px;--v:77px;transform-origin:492px 200px;animation-delay:0.45s,3.45s"/>
+<circle class="p" cx="500" cy="200" r="2.7" style="--c:#a67af9;--x:174px;--y:381px;--u:-341px;--v:25px;transform-origin:500px 200px;animation-delay:0.20s,3.47s"/>
+<circle class="p" cx="556" cy="200" r="2.7" style="--c:#ac82f9;--x:-88px;--y:-368px;--u:-114px;--v:87px;transform-origin:556px 200px;animation-delay:0.24s,3.58s"/>
+<circle class="p" cx="564" cy="200" r="2.7" style="--c:#ad82fa;--x:-374px;--y:-190px;--u:-192px;--v:106px;transform-origin:564px 200px;animation-delay:0.64s,3.60s"/>
+<circle class="p" cx="572" cy="200" r="2.7" style="--c:#ae84fa;--x:540px;--y:53px;--u:-161px;--v:119px;transform-origin:572px 200px;animation-delay:0.55s,3.62s"/>
+<circle class="p" cx="580" cy="200" r="2.7" style="--c:#ae84fa;--x:-645px;--y:60px;--u:-191px;--v:155px;transform-origin:580px 200px;animation-delay:0.63s,3.63s"/>
+<circle class="p" cx="588" cy="200" r="2.7" style="--c:#af86fa;--x:615px;--y:28px;--u:-114px;--v:120px;transform-origin:588px 200px;animation-delay:0.64s,3.65s"/>
+<circle class="p" cx="612" cy="200" r="2.7" style="--c:#b288fa;--x:719px;--y:4px;--u:12px;--v:103px;transform-origin:612px 200px;animation-delay:0.33s,3.70s"/>
+<circle class="p" cx="620" cy="200" r="2.7" style="--c:#b38afa;--x:736px;--y:92px;--u:72px;--v:124px;transform-origin:620px 200px;animation-delay:0.32s,3.71s"/>
+<circle class="p" cx="628" cy="200" r="2.7" style="--c:#b48afa;--x:-457px;--y:68px;--u:94px;--v:70px;transform-origin:628px 200px;animation-delay:0.72s,3.73s"/>
+<circle class="p" cx="636" cy="200" r="2.7" style="--c:#b58cfa;--x:553px;--y:-140px;--u:225px;--v:184px;transform-origin:636px 200px;animation-delay:0.38s,3.75s"/>
+<circle class="p" cx="644" cy="200" r="2.7" style="--c:#b58cfa;--x:25px;--y:-423px;--u:227px;--v:114px;transform-origin:644px 200px;animation-delay:0.75s,3.76s"/>
+<circle class="p" cx="652" cy="200" r="2.7" style="--c:#b68efa;--x:-499px;--y:-229px;--u:181px;--v:57px;transform-origin:652px 200px;animation-delay:0.48s,3.78s"/>
+<circle class="p" cx="676" cy="200" r="2.7" style="--c:#b990fb;--x:-437px;--y:370px;--u:176px;--v:60px;transform-origin:676px 200px;animation-delay:0.61s,3.83s"/>
+<circle class="p" cx="684" cy="200" r="2.7" style="--c:#ba92fb;--x:-393px;--y:-322px;--u:126px;--v:13px;transform-origin:684px 200px;animation-delay:0.50s,3.85s"/>
+<circle class="p" cx="692" cy="200" r="2.7" style="--c:#bb92fb;--x:619px;--y:181px;--u:217px;--v:33px;transform-origin:692px 200px;animation-delay:0.59s,3.86s"/>
+<circle class="p" cx="700" cy="200" r="2.7" style="--c:#bc94fb;--x:-115px;--y:-360px;--u:278px;--v:94px;transform-origin:700px 200px;animation-delay:0.54s,3.88s"/>
+<circle class="p" cx="708" cy="200" r="2.7" style="--c:#bc94fb;--x:398px;--y:-159px;--u:239px;--v:24px;transform-origin:708px 200px;animation-delay:0.82s,3.89s"/>
+<circle class="p" cx="764" cy="200" r="2.7" style="--c:#c39cfc;--x:547px;--y:-289px;--u:231px;--v:12px;transform-origin:764px 200px;animation-delay:0.55s,4.01s"/>
+<circle class="p" cx="772" cy="200" r="2.7" style="--c:#c39cfc;--x:92px;--y:-229px;--u:175px;--v:12px;transform-origin:772px 200px;animation-delay:0.68s,4.03s"/>
+<circle class="p" cx="780" cy="200" r="2.7" style="--c:#c49efc;--x:233px;--y:-187px;--u:181px;--v:34px;transform-origin:780px 200px;animation-delay:0.53s,4.04s"/>
+<circle class="p" cx="788" cy="200" r="2.7" style="--c:#c59efc;--x:-33px;--y:219px;--u:279px;--v:-4px;transform-origin:788px 200px;animation-delay:0.50s,4.06s"/>
+<circle class="p" cx="796" cy="200" r="2.7" style="--c:#c6a0fc;--x:540px;--y:186px;--u:136px;--v:-0px;transform-origin:796px 200px;animation-delay:0.85s,4.07s"/>
+<circle class="p" cx="828" cy="200" r="2.7" style="--c:#caa4fc;--x:494px;--y:-115px;--u:241px;--v:17px;transform-origin:828px 200px;animation-delay:0.77s,4.14s"/>
+<circle class="p" cx="836" cy="200" r="2.7" style="--c:#caa4fd;--x:-311px;--y:181px;--u:326px;--v:62px;transform-origin:836px 200px;animation-delay:0.49s,4.16s"/>
+<circle class="p" cx="844" cy="200" r="2.7" style="--c:#cba6fd;--x:54px;--y:-434px;--u:158px;--v:45px;transform-origin:844px 200px;animation-delay:0.80s,4.17s"/>
+<circle class="p" cx="852" cy="200" r="2.7" style="--c:#cca6fd;--x:293px;--y:-213px;--u:332px;--v:-7px;transform-origin:852px 200px;animation-delay:0.47s,4.19s"/>
+<circle class="p" cx="860" cy="200" r="2.7" style="--c:#cda8fd;--x:-389px;--y:208px;--u:204px;--v:17px;transform-origin:860px 200px;animation-delay:0.48s,4.21s"/>
+<circle class="p" cx="868" cy="200" r="2.7" style="--c:#cea8fd;--x:-561px;--y:-112px;--u:234px;--v:54px;transform-origin:868px 200px;animation-delay:0.89s,4.22s"/>
+<circle class="p" cx="876" cy="200" r="2.7" style="--c:#cfaafd;--x:-363px;--y:101px;--u:166px;--v:11px;transform-origin:876px 200px;animation-delay:0.56s,4.24s"/>
+<circle class="p" cx="884" cy="200" r="2.7" style="--c:#d0aafd;--x:-214px;--y:189px;--u:259px;--v:-2px;transform-origin:884px 200px;animation-delay:0.75s,4.25s"/>
+<circle class="p" cx="892" cy="200" r="2.7" style="--c:#d1acfd;--x:789px;--y:-0px;--u:194px;--v:13px;transform-origin:892px 200px;animation-delay:0.48s,4.27s"/>
+<circle class="p" cx="900" cy="200" r="2.7" style="--c:#d1acfd;--x:-599px;--y:-45px;--u:183px;--v:15px;transform-origin:900px 200px;animation-delay:0.69s,4.29s"/>
+<circle class="p" cx="908" cy="200" r="2.7" style="--c:#d2aefd;--x:684px;--y:-132px;--u:195px;--v:23px;transform-origin:908px 200px;animation-delay:0.51s,4.30s"/>
+<circle class="p" cx="916" cy="200" r="2.7" style="--c:#d3aefe;--x:-139px;--y:393px;--u:172px;--v:9px;transform-origin:916px 200px;animation-delay:0.60s,4.32s"/>
+<circle class="p" cx="924" cy="200" r="2.7" style="--c:#d4b0fe;--x:-655px;--y:-22px;--u:365px;--v:35px;transform-origin:924px 200px;animation-delay:0.82s,4.34s"/>
+<circle class="p" cx="932" cy="200" r="2.7" style="--c:#d5b0fe;--x:652px;--y:74px;--u:337px;--v:-6px;transform-origin:932px 200px;animation-delay:0.66s,4.35s"/>
+<circle class="p" cx="940" cy="200" r="2.7" style="--c:#d6b2fe;--x:-585px;--y:275px;--u:180px;--v:43px;transform-origin:940px 200px;animation-delay:0.81s,4.37s"/>
+<circle class="p" cx="256" cy="208" r="2.7" style="--c:#8b5cf6;--x:-401px;--y:-307px;--u:-146px;--v:29px;transform-origin:256px 208px;animation-delay:0.22s,2.97s"/>
+<circle class="p" cx="264" cy="208" r="2.7" style="--c:#8c5df6;--x:297px;--y:-225px;--u:-344px;--v:15px;transform-origin:264px 208px;animation-delay:0.16s,2.99s"/>
+<circle class="p" cx="272" cy="208" r="2.7" style="--c:#8d5ef6;--x:128px;--y:214px;--u:-172px;--v:1px;transform-origin:272px 208px;animation-delay:0.25s,3.00s"/>
+<circle class="p" cx="280" cy="208" r="2.7" style="--c:#8e5ff6;--x:499px;--y:120px;--u:-323px;--v:43px;transform-origin:280px 208px;animation-delay:0.12s,3.02s"/>
+<circle class="p" cx="288" cy="208" r="2.7" style="--c:#8e60f6;--x:386px;--y:-142px;--u:-266px;--v:45px;transform-origin:288px 208px;animation-delay:0.16s,3.04s"/>
+<circle class="p" cx="296" cy="208" r="2.7" style="--c:#8f61f6;--x:704px;--y:-61px;--u:-172px;--v:6px;transform-origin:296px 208px;animation-delay:0.38s,3.05s"/>
+<circle class="p" cx="304" cy="208" r="2.7" style="--c:#9062f7;--x:-653px;--y:-165px;--u:-169px;--v:-10px;transform-origin:304px 208px;animation-delay:0.44s,3.07s"/>
+<circle class="p" cx="312" cy="208" r="2.7" style="--c:#9163f7;--x:-462px;--y:-201px;--u:-278px;--v:6px;transform-origin:312px 208px;animation-delay:0.32s,3.08s"/>
+<circle class="p" cx="320" cy="208" r="2.7" style="--c:#9264f7;--x:-84px;--y:306px;--u:-315px;--v:5px;transform-origin:320px 208px;animation-delay:0.21s,3.10s"/>
+<circle class="p" cx="328" cy="208" r="2.7" style="--c:#9365f7;--x:9px;--y:-250px;--u:-273px;--v:49px;transform-origin:328px 208px;animation-delay:0.45s,3.12s"/>
+<circle class="p" cx="336" cy="208" r="2.7" style="--c:#9466f7;--x:-13px;--y:347px;--u:-219px;--v:39px;transform-origin:336px 208px;animation-delay:0.54s,3.13s"/>
+<circle class="p" cx="376" cy="208" r="2.7" style="--c:#986bf7;--x:-100px;--y:-225px;--u:-215px;--v:66px;transform-origin:376px 208px;animation-delay:0.54s,3.22s"/>
+<circle class="p" cx="384" cy="208" r="2.7" style="--c:#996cf7;--x:643px;--y:168px;--u:-208px;--v:-12px;transform-origin:384px 208px;animation-delay:0.28s,3.23s"/>
+<circle class="p" cx="392" cy="208" r="2.7" style="--c:#9a6df8;--x:-209px;--y:351px;--u:-298px;--v:35px;transform-origin:392px 208px;animation-delay:0.35s,3.25s"/>
+<circle class="p" cx="400" cy="208" r="2.7" style="--c:#9b6ef8;--x:-667px;--y:-71px;--u:-223px;--v:35px;transform-origin:400px 208px;animation-delay:0.32s,3.26s"/>
+<circle class="p" cx="408" cy="208" r="2.7" style="--c:#9c6ff8;--x:-411px;--y:-148px;--u:-198px;--v:68px;transform-origin:408px 208px;animation-delay:0.43s,3.28s"/>
+<circle class="p" cx="416" cy="208" r="2.7" style="--c:#9c70f8;--x:-682px;--y:231px;--u:-172px;--v:45px;transform-origin:416px 208px;animation-delay:0.14s,3.30s"/>
+<circle class="p" cx="424" cy="208" r="2.7" style="--c:#9d71f8;--x:-195px;--y:-237px;--u:-180px;--v:28px;transform-origin:424px 208px;animation-delay:0.29s,3.31s"/>
+<circle class="p" cx="472" cy="208" r="2.7" style="--c:#a377f8;--x:54px;--y:-439px;--u:-342px;--v:56px;transform-origin:472px 208px;animation-delay:0.64s,3.41s"/>
+<circle class="p" cx="480" cy="208" r="2.7" style="--c:#a478f9;--x:415px;--y:-31px;--u:-353px;--v:70px;transform-origin:480px 208px;animation-delay:0.23s,3.43s"/>
+<circle class="p" cx="488" cy="208" r="2.7" style="--c:#a479f9;--x:-9px;--y:-299px;--u:-304px;--v:68px;transform-origin:488px 208px;animation-delay:0.35s,3.44s"/>
+<circle class="p" cx="496" cy="208" r="2.7" style="--c:#a57af9;--x:661px;--y:-5px;--u:-361px;--v:83px;transform-origin:496px 208px;animation-delay:0.61s,3.46s"/>
+<circle class="p" cx="504" cy="208" r="2.7" style="--c:#a67bf9;--x:-496px;--y:-243px;--u:-240px;--v:50px;transform-origin:504px 208px;animation-delay:0.45s,3.48s"/>
+<circle class="p" cx="552" cy="208" r="2.7" style="--c:#ab81f9;--x:-402px;--y:325px;--u:-150px;--v:103px;transform-origin:552px 208px;animation-delay:0.55s,3.58s"/>
+<circle class="p" cx="560" cy="208" r="2.7" style="--c:#ac82f9;--x:107px;--y:-299px;--u:-119px;--v:59px;transform-origin:560px 208px;animation-delay:0.49s,3.59s"/>
+<circle class="p" cx="568" cy="208" r="2.7" style="--c:#ad83fa;--x:139px;--y:258px;--u:-178px;--v:129px;transform-origin:568px 208px;animation-delay:0.65s,3.61s"/>
+<circle class="p" cx="576" cy="208" r="2.7" style="--c:#ae84fa;--x:-269px;--y:-200px;--u:-101px;--v:98px;transform-origin:576px 208px;animation-delay:0.61s,3.62s"/>
+<circle class="p" cx="584" cy="208" r="2.7" style="--c:#af85fa;--x:743px;--y:120px;--u:-153px;--v:175px;transform-origin:584px 208px;animation-delay:0.25s,3.64s"/>
+<circle class="p" cx="592" cy="208" r="2.7" style="--c:#b086fa;--x:224px;--y:-393px;--u:-80px;--v:78px;transform-origin:592px 208px;animation-delay:0.33s,3.66s"/>
+<circle class="p" cx="600" cy="208" r="2.7" style="--c:#b187fa;--x:589px;--y:-233px;--u:-77px;--v:102px;transform-origin:600px 208px;animation-delay:0.29s,3.67s"/>
+<circle class="p" cx="608" cy="208" r="2.7" style="--c:#b288fa;--x:187px;--y:306px;--u:-12px;--v:94px;transform-origin:608px 208px;animation-delay:0.62s,3.69s"/>
+<circle class="p" cx="616" cy="208" r="2.7" style="--c:#b289fa;--x:372px;--y:-205px;--u:52px;--v:230px;transform-origin:616px 208px;animation-delay:0.29s,3.71s"/>
+<circle class="p" cx="624" cy="208" r="2.7" style="--c:#b38afa;--x:765px;--y:144px;--u:93px;--v:98px;transform-origin:624px 208px;animation-delay:0.51s,3.72s"/>
+<circle class="p" cx="632" cy="208" r="2.7" style="--c:#b48bfa;--x:409px;--y:275px;--u:219px;--v:247px;transform-origin:632px 208px;animation-delay:0.69s,3.74s"/>
+<circle class="p" cx="640" cy="208" r="2.7" style="--c:#b58cfa;--x:-451px;--y:131px;--u:75px;--v:44px;transform-origin:640px 208px;animation-delay:0.51s,3.76s"/>
+<circle class="p" cx="648" cy="208" r="2.7" style="--c:#b68dfa;--x:410px;--y:99px;--u:230px;--v:161px;transform-origin:648px 208px;animation-delay:0.69s,3.77s"/>
+<circle class="p" cx="680" cy="208" r="2.7" style="--c:#b991fb;--x:-534px;--y:-284px;--u:216px;--v:47px;transform-origin:680px 208px;animation-delay:0.77s,3.84s"/>
+<circle class="p" cx="688" cy="208" r="2.7" style="--c:#ba92fb;--x:160px;--y:403px;--u:243px;--v:78px;transform-origin:688px 208px;animation-delay:0.57s,3.85s"/>
+<circle class="p" cx="696" cy="208" r="2.7" style="--c:#bb93fb;--x:-199px;--y:194px;--u:139px;--v:57px;transform-origin:696px 208px;animation-delay:0.42s,3.87s"/>
+<circle class="p" cx="704" cy="208" r="2.7" style="--c:#bc94fb;--x:-116px;--y:-312px;--u:147px;--v:89px;transform-origin:704px 208px;animation-delay:0.82s,3.89s"/>
+<circle class="p" cx="712" cy="208" r="2.7" style="--c:#bd95fb;--x:352px;--y:-143px;--u:142px;--v:26px;transform-origin:712px 208px;animation-delay:0.68s,3.90s"/>
+<circle class="p" cx="760" cy="208" r="2.7" style="--c:#c29bfc;--x:-289px;--y:-344px;--u:314px;--v:61px;transform-origin:760px 208px;animation-delay:0.51s,4.00s"/>
+<circle class="p" cx="768" cy="208" r="2.7" style="--c:#c39cfc;--x:80px;--y:-282px;--u:190px;--v:15px;transform-origin:768px 208px;animation-delay:0.45s,4.02s"/>
+<circle class="p" cx="776" cy="208" r="2.7" style="--c:#c49dfc;--x:-335px;--y:-195px;--u:129px;--v:47px;transform-origin:776px 208px;animation-delay:0.73s,4.03s"/>
+<circle class="p" cx="784" cy="208" r="2.7" style="--c:#c59efc;--x:466px;--y:-273px;--u:233px;--v:5px;transform-origin:784px 208px;animation-delay:0.70s,4.05s"/>
+<circle class="p" cx="792" cy="208" r="2.7" style="--c:#c69ffc;--x:-408px;--y:-221px;--u:177px;--v:24px;transform-origin:792px 208px;animation-delay:0.61s,4.07s"/>
+<circle class="p" cx="840" cy="208" r="2.7" style="--c:#cba5fd;--x:475px;--y:-349px;--u:253px;--v:31px;transform-origin:840px 208px;animation-delay:0.80s,4.16s"/>
+<circle class="p" cx="848" cy="208" r="2.7" style="--c:#cca6fd;--x:-82px;--y:-282px;--u:172px;--v:-15px;transform-origin:848px 208px;animation-delay:0.88s,4.18s"/>
+<circle class="p" cx="856" cy="208" r="2.7" style="--c:#cda7fd;--x:508px;--y:309px;--u:366px;--v:6px;transform-origin:856px 208px;animation-delay:0.77s,4.20s"/>
+<circle class="p" cx="864" cy="208" r="2.7" style="--c:#cea8fd;--x:653px;--y:81px;--u:353px;--v:25px;transform-origin:864px 208px;animation-delay:0.69s,4.21s"/>
+<circle class="p" cx="872" cy="208" r="2.7" style="--c:#cea9fd;--x:422px;--y:298px;--u:327px;--v:-5px;transform-origin:872px 208px;animation-delay:0.89s,4.23s"/>
+<circle class="p" cx="880" cy="208" r="2.7" style="--c:#cfaafd;--x:-294px;--y:-296px;--u:290px;--v:57px;transform-origin:880px 208px;animation-delay:0.75s,4.25s"/>
+<circle class="p" cx="888" cy="208" r="2.7" style="--c:#d0abfd;--x:-404px;--y:148px;--u:255px;--v:40px;transform-origin:888px 208px;animation-delay:0.63s,4.26s"/>
+<circle class="p" cx="896" cy="208" r="2.7" style="--c:#d1acfd;--x:451px;--y:-202px;--u:237px;--v:62px;transform-origin:896px 208px;animation-delay:0.92s,4.28s"/>
+<circle class="p" cx="904" cy="208" r="2.7" style="--c:#d2adfd;--x:-102px;--y:-297px;--u:167px;--v:43px;transform-origin:904px 208px;animation-delay:0.84s,4.30s"/>
+<circle class="p" cx="912" cy="208" r="2.7" style="--c:#d3aefd;--x:-367px;--y:160px;--u:346px;--v:63px;transform-origin:912px 208px;animation-delay:0.71s,4.31s"/>
+<circle class="p" cx="920" cy="208" r="2.7" style="--c:#d4affe;--x:407px;--y:-247px;--u:292px;--v:31px;transform-origin:920px 208px;animation-delay:0.88s,4.33s"/>
+<circle class="p" cx="928" cy="208" r="2.7" style="--c:#d4b0fe;--x:-273px;--y:-419px;--u:271px;--v:43px;transform-origin:928px 208px;animation-delay:0.90s,4.34s"/>
+<circle class="p" cx="936" cy="208" r="2.7" style="--c:#d5b1fe;--x:-275px;--y:-336px;--u:112px;--v:-8px;transform-origin:936px 208px;animation-delay:0.65s,4.36s"/>
+<circle class="p" cx="260" cy="216" r="2.7" style="--c:#8b5cf6;--x:115px;--y:-263px;--u:-185px;--v:54px;transform-origin:260px 216px;animation-delay:0.12s,2.98s"/>
+<circle class="p" cx="268" cy="216" r="2.7" style="--c:#8c5ef6;--x:-317px;--y:385px;--u:-380px;--v:45px;transform-origin:268px 216px;animation-delay:0.21s,2.99s"/>
+<circle class="p" cx="276" cy="216" r="2.7" style="--c:#8d5ef6;--x:-168px;--y:427px;--u:-127px;--v:35px;transform-origin:276px 216px;animation-delay:0.40s,3.01s"/>
+<circle class="p" cx="284" cy="216" r="2.7" style="--c:#8e60f6;--x:-713px;--y:-176px;--u:-321px;--v:-1px;transform-origin:284px 216px;animation-delay:0.46s,3.03s"/>
+<circle class="p" cx="292" cy="216" r="2.7" style="--c:#8f60f6;--x:211px;--y:216px;--u:-211px;--v:9px;transform-origin:292px 216px;animation-delay:0.24s,3.04s"/>
+<circle class="p" cx="300" cy="216" r="2.7" style="--c:#9062f6;--x:-171px;--y:250px;--u:-294px;--v:-2px;transform-origin:300px 216px;animation-delay:0.48s,3.06s"/>
+<circle class="p" cx="308" cy="216" r="2.7" style="--c:#9162f7;--x:243px;--y:253px;--u:-293px;--v:72px;transform-origin:308px 216px;animation-delay:0.47s,3.08s"/>
+<circle class="p" cx="316" cy="216" r="2.7" style="--c:#9264f7;--x:-753px;--y:-114px;--u:-299px;--v:76px;transform-origin:316px 216px;animation-delay:0.52s,3.09s"/>
+<circle class="p" cx="324" cy="216" r="2.7" style="--c:#9264f7;--x:-573px;--y:60px;--u:-288px;--v:56px;transform-origin:324px 216px;animation-delay:0.23s,3.11s"/>
+<circle class="p" cx="332" cy="216" r="2.7" style="--c:#9366f7;--x:398px;--y:93px;--u:-315px;--v:4px;transform-origin:332px 216px;animation-delay:0.24s,3.13s"/>
+<circle class="p" cx="380" cy="216" r="2.7" style="--c:#996cf7;--x:-449px;--y:-218px;--u:-121px;--v:33px;transform-origin:380px 216px;animation-delay:0.24s,3.22s"/>
+<circle class="p" cx="388" cy="216" r="2.7" style="--c:#996cf8;--x:-540px;--y:44px;--u:-256px;--v:50px;transform-origin:388px 216px;animation-delay:0.25s,3.24s"/>
+<circle class="p" cx="396" cy="216" r="2.7" style="--c:#9a6ef8;--x:-421px;--y:341px;--u:-321px;--v:82px;transform-origin:396px 216px;animation-delay:0.40s,3.26s"/>
+<circle class="p" cx="404" cy="216" r="2.7" style="--c:#9b6ef8;--x:774px;--y:-6px;--u:-157px;--v:-14px;transform-origin:404px 216px;animation-delay:0.58s,3.27s"/>
+<circle class="p" cx="412" cy="216" r="2.7" style="--c:#9c70f8;--x:68px;--y:257px;--u:-228px;--v:58px;transform-origin:412px 216px;animation-delay:0.54s,3.29s"/>
+<circle class="p" cx="420" cy="216" r="2.7" style="--c:#9d70f8;--x:-355px;--y:-286px;--u:-237px;--v:5px;transform-origin:420px 216px;animation-delay:0.18s,3.31s"/>
+<circle class="p" cx="428" cy="216" r="2.7" style="--c:#9e72f8;--x:461px;--y:-2px;--u:-202px;--v:57px;transform-origin:428px 216px;animation-delay:0.17s,3.32s"/>
+<circle class="p" cx="468" cy="216" r="2.7" style="--c:#a276f8;--x:176px;--y:-342px;--u:-156px;--v:70px;transform-origin:468px 216px;animation-delay:0.52s,3.40s"/>
+<circle class="p" cx="476" cy="216" r="2.7" style="--c:#a378f8;--x:362px;--y:304px;--u:-156px;--v:24px;transform-origin:476px 216px;animation-delay:0.65s,3.42s"/>
+<circle class="p" cx="484" cy="216" r="2.7" style="--c:#a478f9;--x:-804px;--y:-43px;--u:-220px;--v:26px;transform-origin:484px 216px;animation-delay:0.60s,3.44s"/>
+<circle class="p" cx="492" cy="216" r="2.7" style="--c:#a57af9;--x:-432px;--y:-184px;--u:-282px;--v:64px;transform-origin:492px 216px;animation-delay:0.18s,3.45s"/>
+<circle class="p" cx="500" cy="216" r="2.7" style="--c:#a67af9;--x:-454px;--y:-340px;--u:-147px;--v:12px;transform-origin:500px 216px;animation-delay:0.20s,3.47s"/>
+<circle class="p" cx="564" cy="216" r="2.7" style="--c:#ad82fa;--x:-776px;--y:-13px;--u:-215px;--v:195px;transform-origin:564px 216px;animation-delay:0.33s,3.60s"/>
+<circle class="p" cx="572" cy="216" r="2.7" style="--c:#ae84fa;--x:-436px;--y:58px;--u:-142px;--v:102px;transform-origin:572px 216px;animation-delay:0.24s,3.62s"/>
+<circle class="p" cx="580" cy="216" r="2.7" style="--c:#ae84fa;--x:447px;--y:284px;--u:-165px;--v:150px;transform-origin:580px 216px;animation-delay:0.54s,3.63s"/>
+<circle class="p" cx="588" cy="216" r="2.7" style="--c:#af86fa;--x:679px;--y:132px;--u:-96px;--v:188px;transform-origin:588px 216px;animation-delay:0.63s,3.65s"/>
+<circle class="p" cx="596" cy="216" r="2.7" style="--c:#b086fa;--x:-468px;--y:-64px;--u:-103px;--v:203px;transform-origin:596px 216px;animation-delay:0.68s,3.67s"/>
+<circle class="p" cx="604" cy="216" r="2.7" style="--c:#b188fa;--x:690px;--y:-58px;--u:-17px;--v:124px;transform-origin:604px 216px;animation-delay:0.36s,3.68s"/>
+<circle class="p" cx="612" cy="216" r="2.7" style="--c:#b288fa;--x:292px;--y:-267px;--u:21px;--v:143px;transform-origin:612px 216px;animation-delay:0.69s,3.70s"/>
+<circle class="p" cx="620" cy="216" r="2.7" style="--c:#b38afa;--x:525px;--y:-313px;--u:60px;--v:172px;transform-origin:620px 216px;animation-delay:0.34s,3.71s"/>
+<circle class="p" cx="628" cy="216" r="2.7" style="--c:#b48afa;--x:130px;--y:333px;--u:109px;--v:193px;transform-origin:628px 216px;animation-delay:0.38s,3.73s"/>
+<circle class="p" cx="636" cy="216" r="2.7" style="--c:#b58cfa;--x:366px;--y:-216px;--u:108px;--v:159px;transform-origin:636px 216px;animation-delay:0.49s,3.75s"/>
+<circle class="p" cx="676" cy="216" r="2.7" style="--c:#b990fb;--x:400px;--y:275px;--u:122px;--v:62px;transform-origin:676px 216px;animation-delay:0.72s,3.83s"/>
+<circle class="p" cx="684" cy="216" r="2.7" style="--c:#ba92fb;--x:75px;--y:-350px;--u:197px;--v:96px;transform-origin:684px 216px;animation-delay:0.54s,3.85s"/>
+<circle class="p" cx="692" cy="216" r="2.7" style="--c:#bb92fb;--x:-599px;--y:-19px;--u:158px;--v:59px;transform-origin:692px 216px;animation-delay:0.34s,3.86s"/>
+<circle class="p" cx="700" cy="216" r="2.7" style="--c:#bc94fb;--x:568px;--y:228px;--u:212px;--v:99px;transform-origin:700px 216px;animation-delay:0.64s,3.88s"/>
+<circle class="p" cx="708" cy="216" r="2.7" style="--c:#bc94fb;--x:-730px;--y:89px;--u:208px;--v:105px;transform-origin:708px 216px;animation-delay:0.56s,3.89s"/>
+<circle class="p" cx="764" cy="216" r="2.7" style="--c:#c39cfc;--x:-692px;--y:-21px;--u:326px;--v:72px;transform-origin:764px 216px;animation-delay:0.44s,4.01s"/>
+<circle class="p" cx="772" cy="216" r="2.7" style="--c:#c39cfc;--x:-408px;--y:-319px;--u:150px;--v:38px;transform-origin:772px 216px;animation-delay:0.71s,4.03s"/>
+<circle class="p" cx="780" cy="216" r="2.7" style="--c:#c49efc;--x:-421px;--y:171px;--u:245px;--v:76px;transform-origin:780px 216px;animation-delay:0.45s,4.04s"/>
+<circle class="p" cx="788" cy="216" r="2.7" style="--c:#c59efc;--x:-631px;--y:-117px;--u:172px;--v:70px;transform-origin:788px 216px;animation-delay:0.87s,4.06s"/>
+<circle class="p" cx="796" cy="216" r="2.7" style="--c:#c6a0fc;--x:-547px;--y:-270px;--u:220px;--v:44px;transform-origin:796px 216px;animation-delay:0.39s,4.07s"/>
+<circle class="p" cx="844" cy="216" r="2.7" style="--c:#cba6fd;--x:-694px;--y:-121px;--u:249px;--v:-0px;transform-origin:844px 216px;animation-delay:0.54s,4.17s"/>
+<circle class="p" cx="852" cy="216" r="2.7" style="--c:#cca6fd;--x:-485px;--y:-220px;--u:301px;--v:71px;transform-origin:852px 216px;animation-delay:0.46s,4.19s"/>
+<circle class="p" cx="860" cy="216" r="2.7" style="--c:#cda8fd;--x:243px;--y:-335px;--u:172px;--v:2px;transform-origin:860px 216px;animation-delay:0.68s,4.21s"/>
+<circle class="p" cx="868" cy="216" r="2.7" style="--c:#cea8fd;--x:507px;--y:-112px;--u:132px;--v:39px;transform-origin:868px 216px;animation-delay:0.50s,4.22s"/>
+<circle class="p" cx="876" cy="216" r="2.7" style="--c:#cfaafd;--x:-179px;--y:243px;--u:211px;--v:68px;transform-origin:876px 216px;animation-delay:0.89s,4.24s"/>
+<circle class="p" cx="884" cy="216" r="2.7" style="--c:#d0aafd;--x:347px;--y:152px;--u:306px;--v:54px;transform-origin:884px 216px;animation-delay:0.52s,4.25s"/>
+<circle class="p" cx="892" cy="216" r="2.7" style="--c:#d1acfd;--x:208px;--y:-186px;--u:274px;--v:24px;transform-origin:892px 216px;animation-delay:0.77s,4.27s"/>
+<circle class="p" cx="900" cy="216" r="2.7" style="--c:#d1acfd;--x:-117px;--y:-244px;--u:152px;--v:-14px;transform-origin:900px 216px;animation-delay:0.54s,4.29s"/>
+<circle class="p" cx="908" cy="216" r="2.7" style="--c:#d2aefd;--x:509px;--y:70px;--u:276px;--v:31px;transform-origin:908px 216px;animation-delay:0.52s,4.30s"/>
+<circle class="p" cx="916" cy="216" r="2.7" style="--c:#d3aefe;--x:174px;--y:280px;--u:337px;--v:9px;transform-origin:916px 216px;animation-delay:0.90s,4.32s"/>
+<circle class="p" cx="924" cy="216" r="2.7" style="--c:#d4b0fe;--x:-255px;--y:274px;--u:243px;--v:-12px;transform-origin:924px 216px;animation-delay:0.81s,4.34s"/>
+<circle class="p" cx="932" cy="216" r="2.7" style="--c:#d5b0fe;--x:367px;--y:-146px;--u:374px;--v:46px;transform-origin:932px 216px;animation-delay:0.81s,4.35s"/>
+<circle class="p" cx="256" cy="224" r="2.7" style="--c:#8b5cf6;--x:-616px;--y:121px;--u:-330px;--v:43px;transform-origin:256px 224px;animation-delay:0.44s,2.97s"/>
+<circle class="p" cx="264" cy="224" r="2.7" style="--c:#8c5df6;--x:571px;--y:27px;--u:-133px;--v:29px;transform-origin:264px 224px;animation-delay:0.26s,2.99s"/>
+<circle class="p" cx="272" cy="224" r="2.7" style="--c:#8d5ef6;--x:241px;--y:176px;--u:-323px;--v:38px;transform-origin:272px 224px;animation-delay:0.36s,3.00s"/>
+<circle class="p" cx="280" cy="224" r="2.7" style="--c:#8e5ff6;--x:368px;--y:304px;--u:-223px;--v:47px;transform-origin:280px 224px;animation-delay:0.49s,3.02s"/>
+<circle class="p" cx="288" cy="224" r="2.7" style="--c:#8e60f6;--x:302px;--y:-246px;--u:-330px;--v:28px;transform-origin:288px 224px;animation-delay:0.35s,3.04s"/>
+<circle class="p" cx="296" cy="224" r="2.7" style="--c:#8f61f6;--x:-297px;--y:281px;--u:-236px;--v:7px;transform-origin:296px 224px;animation-delay:0.48s,3.05s"/>
+<circle class="p" cx="304" cy="224" r="2.7" style="--c:#9062f7;--x:297px;--y:419px;--u:-174px;--v:33px;transform-origin:304px 224px;animation-delay:0.04s,3.07s"/>
+<circle class="p" cx="312" cy="224" r="2.7" style="--c:#9163f7;--x:-459px;--y:-139px;--u:-284px;--v:62px;transform-origin:312px 224px;animation-delay:0.21s,3.08s"/>
+<circle class="p" cx="320" cy="224" r="2.7" style="--c:#9264f7;--x:-555px;--y:-152px;--u:-333px;--v:88px;transform-origin:320px 224px;animation-delay:0.29s,3.10s"/>
+<circle class="p" cx="328" cy="224" r="2.7" style="--c:#9365f7;--x:190px;--y:-194px;--u:-271px;--v:26px;transform-origin:328px 224px;animation-delay:0.20s,3.12s"/>
+<circle class="p" cx="336" cy="224" r="2.7" style="--c:#9466f7;--x:-689px;--y:-18px;--u:-131px;--v:-9px;transform-origin:336px 224px;animation-delay:0.25s,3.13s"/>
+<circle class="p" cx="376" cy="224" r="2.7" style="--c:#986bf7;--x:462px;--y:-249px;--u:-207px;--v:65px;transform-origin:376px 224px;animation-delay:0.13s,3.22s"/>
+<circle class="p" cx="384" cy="224" r="2.7" style="--c:#996cf7;--x:-514px;--y:94px;--u:-117px;--v:9px;transform-origin:384px 224px;animation-delay:0.12s,3.23s"/>
+<circle class="p" cx="392" cy="224" r="2.7" style="--c:#9a6df8;--x:-37px;--y:398px;--u:-183px;--v:33px;transform-origin:392px 224px;animation-delay:0.36s,3.25s"/>
+<circle class="p" cx="400" cy="224" r="2.7" style="--c:#9b6ef8;--x:81px;--y:-374px;--u:-303px;--v:65px;transform-origin:400px 224px;animation-delay:0.26s,3.26s"/>
+<circle class="p" cx="408" cy="224" r="2.7" style="--c:#9c6ff8;--x:-279px;--y:-345px;--u:-393px;--v:97px;transform-origin:408px 224px;animation-delay:0.51s,3.28s"/>
+<circle class="p" cx="416" cy="224" r="2.7" style="--c:#9c70f8;--x:-181px;--y:340px;--u:-315px;--v:103px;transform-origin:416px 224px;animation-delay:0.29s,3.30s"/>
+<circle class="p" cx="424" cy="224" r="2.7" style="--c:#9d71f8;--x:450px;--y:-335px;--u:-193px;--v:37px;transform-origin:424px 224px;animation-delay:0.13s,3.31s"/>
+<circle class="p" cx="472" cy="224" r="2.7" style="--c:#a377f8;--x:634px;--y:197px;--u:-348px;--v:102px;transform-origin:472px 224px;animation-delay:0.59s,3.41s"/>
+<circle class="p" cx="480" cy="224" r="2.7" style="--c:#a478f9;--x:444px;--y:135px;--u:-304px;--v:132px;transform-origin:480px 224px;animation-delay:0.48s,3.43s"/>
+<circle class="p" cx="488" cy="224" r="2.7" style="--c:#a479f9;--x:33px;--y:-365px;--u:-328px;--v:74px;transform-origin:488px 224px;animation-delay:0.62s,3.44s"/>
+<circle class="p" cx="496" cy="224" r="2.7" style="--c:#a57af9;--x:127px;--y:411px;--u:-193px;--v:26px;transform-origin:496px 224px;animation-delay:0.25s,3.46s"/>
+<circle class="p" cx="504" cy="224" r="2.7" style="--c:#a67bf9;--x:513px;--y:-6px;--u:-368px;--v:116px;transform-origin:504px 224px;animation-delay:0.49s,3.48s"/>
+<circle class="p" cx="568" cy="224" r="2.7" style="--c:#ad83fa;--x:464px;--y:-52px;--u:-142px;--v:122px;transform-origin:568px 224px;animation-delay:0.25s,3.61s"/>
+<circle class="p" cx="576" cy="224" r="2.7" style="--c:#ae84fa;--x:-496px;--y:245px;--u:-124px;--v:131px;transform-origin:576px 224px;animation-delay:0.36s,3.62s"/>
+<circle class="p" cx="584" cy="224" r="2.7" style="--c:#af85fa;--x:-429px;--y:-31px;--u:-54px;--v:172px;transform-origin:584px 224px;animation-delay:0.68s,3.64s"/>
+<circle class="p" cx="592" cy="224" r="2.7" style="--c:#b086fa;--x:-776px;--y:83px;--u:-108px;--v:185px;transform-origin:592px 224px;animation-delay:0.73s,3.66s"/>
+<circle class="p" cx="600" cy="224" r="2.7" style="--c:#b187fa;--x:-251px;--y:257px;--u:-33px;--v:82px;transform-origin:600px 224px;animation-delay:0.73s,3.67s"/>
+<circle class="p" cx="608" cy="224" r="2.7" style="--c:#b288fa;--x:-504px;--y:2px;--u:6px;--v:128px;transform-origin:608px 224px;animation-delay:0.64s,3.69s"/>
+<circle class="p" cx="616" cy="224" r="2.7" style="--c:#b289fa;--x:-240px;--y:291px;--u:49px;--v:246px;transform-origin:616px 224px;animation-delay:0.64s,3.71s"/>
+<circle class="p" cx="624" cy="224" r="2.7" style="--c:#b38afa;--x:635px;--y:-143px;--u:105px;--v:148px;transform-origin:624px 224px;animation-delay:0.74s,3.72s"/>
+<circle class="p" cx="632" cy="224" r="2.7" style="--c:#b48bfa;--x:-233px;--y:-216px;--u:48px;--v:103px;transform-origin:632px 224px;animation-delay:0.62s,3.74s"/>
+<circle class="p" cx="680" cy="224" r="2.7" style="--c:#b991fb;--x:-161px;--y:-340px;--u:167px;--v:69px;transform-origin:680px 224px;animation-delay:0.56s,3.84s"/>
+<circle class="p" cx="688" cy="224" r="2.7" style="--c:#ba92fb;--x:-371px;--y:-334px;--u:130px;--v:62px;transform-origin:688px 224px;animation-delay:0.36s,3.85s"/>
+<circle class="p" cx="696" cy="224" r="2.7" style="--c:#bb93fb;--x:222px;--y:327px;--u:235px;--v:151px;transform-origin:696px 224px;animation-delay:0.36s,3.87s"/>
+<circle class="p" cx="704" cy="224" r="2.7" style="--c:#bc94fb;--x:-147px;--y:418px;--u:266px;--v:96px;transform-origin:704px 224px;animation-delay:0.67s,3.89s"/>
+<circle class="p" cx="712" cy="224" r="2.7" style="--c:#bd95fb;--x:-450px;--y:-52px;--u:283px;--v:125px;transform-origin:712px 224px;animation-delay:0.44s,3.90s"/>
+<circle class="p" cx="760" cy="224" r="2.7" style="--c:#c29bfc;--x:106px;--y:231px;--u:282px;--v:104px;transform-origin:760px 224px;animation-delay:0.70s,4.00s"/>
+<circle class="p" cx="768" cy="224" r="2.7" style="--c:#c39cfc;--x:-610px;--y:299px;--u:146px;--v:50px;transform-origin:768px 224px;animation-delay:0.58s,4.02s"/>
+<circle class="p" cx="776" cy="224" r="2.7" style="--c:#c49dfc;--x:371px;--y:-373px;--u:244px;--v:88px;transform-origin:776px 224px;animation-delay:0.38s,4.03s"/>
+<circle class="p" cx="784" cy="224" r="2.7" style="--c:#c59efc;--x:398px;--y:38px;--u:234px;--v:42px;transform-origin:784px 224px;animation-delay:0.56s,4.05s"/>
+<circle class="p" cx="792" cy="224" r="2.7" style="--c:#c69ffc;--x:-291px;--y:181px;--u:335px;--v:77px;transform-origin:792px 224px;animation-delay:0.46s,4.07s"/>
+<circle class="p" cx="856" cy="224" r="2.7" style="--c:#cda7fd;--x:248px;--y:192px;--u:293px;--v:36px;transform-origin:856px 224px;animation-delay:0.71s,4.20s"/>
+<circle class="p" cx="864" cy="224" r="2.7" style="--c:#cea8fd;--x:493px;--y:187px;--u:265px;--v:56px;transform-origin:864px 224px;animation-delay:0.55s,4.21s"/>
+<circle class="p" cx="872" cy="224" r="2.7" style="--c:#cea9fd;--x:500px;--y:334px;--u:170px;--v:9px;transform-origin:872px 224px;animation-delay:0.82s,4.23s"/>
+<circle class="p" cx="880" cy="224" r="2.7" style="--c:#cfaafd;--x:325px;--y:-303px;--u:236px;--v:-2px;transform-origin:880px 224px;animation-delay:0.93s,4.25s"/>
+<circle class="p" cx="888" cy="224" r="2.7" style="--c:#d0abfd;--x:401px;--y:-10px;--u:349px;--v:15px;transform-origin:888px 224px;animation-delay:0.91s,4.26s"/>
+<circle class="p" cx="896" cy="224" r="2.7" style="--c:#d1acfd;--x:158px;--y:258px;--u:340px;--v:31px;transform-origin:896px 224px;animation-delay:0.49s,4.28s"/>
+<circle class="p" cx="904" cy="224" r="2.7" style="--c:#d2adfd;--x:12px;--y:-227px;--u:317px;--v:57px;transform-origin:904px 224px;animation-delay:0.55s,4.30s"/>
+<circle class="p" cx="912" cy="224" r="2.7" style="--c:#d3aefd;--x:-719px;--y:180px;--u:164px;--v:55px;transform-origin:912px 224px;animation-delay:0.76s,4.31s"/>
+<circle class="p" cx="920" cy="224" r="2.7" style="--c:#d4affe;--x:-815px;--y:6px;--u:331px;--v:65px;transform-origin:920px 224px;animation-delay:0.87s,4.33s"/>
+<circle class="p" cx="928" cy="224" r="2.7" style="--c:#d4b0fe;--x:-86px;--y:213px;--u:151px;--v:38px;transform-origin:928px 224px;animation-delay:0.57s,4.34s"/>
+<circle class="p" cx="936" cy="224" r="2.7" style="--c:#d5b1fe;--x:-397px;--y:149px;--u:168px;--v:19px;transform-origin:936px 224px;animation-delay:0.60s,4.36s"/>
+<circle class="p" cx="908" cy="232" r="2.7" style="--c:#d2aefd;--x:-674px;--y:78px;--u:260px;--v:36px;transform-origin:908px 232px;animation-delay:0.73s,4.30s"/>
+<circle class="p" cx="916" cy="232" r="2.7" style="--c:#d3aefe;--x:-127px;--y:289px;--u:208px;--v:15px;transform-origin:916px 232px;animation-delay:0.49s,4.32s"/>
+<circle class="p" cx="924" cy="232" r="2.7" style="--c:#d4b0fe;--x:-651px;--y:207px;--u:120px;--v:-14px;transform-origin:924px 232px;animation-delay:0.57s,4.34s"/>
+<circle class="p" cx="932" cy="232" r="2.7" style="--c:#d5b0fe;--x:-54px;--y:360px;--u:242px;--v:12px;transform-origin:932px 232px;animation-delay:0.53s,4.35s"/>
+<circle class="p" cx="940" cy="232" r="2.7" style="--c:#d6b2fe;--x:559px;--y:-157px;--u:208px;--v:40px;transform-origin:940px 232px;animation-delay:0.93s,4.37s"/>
+<circle class="p" cx="948" cy="232" r="2.7" style="--c:#d7b2fe;--x:286px;--y:161px;--u:254px;--v:-6px;transform-origin:948px 232px;animation-delay:0.58s,4.39s"/>
+<circle class="p" cx="912" cy="240" r="2.7" style="--c:#d3aefd;--x:693px;--y:-36px;--u:344px;--v:19px;transform-origin:912px 240px;animation-delay:0.87s,4.31s"/>
+<circle class="p" cx="920" cy="240" r="2.7" style="--c:#d4affe;--x:30px;--y:262px;--u:340px;--v:32px;transform-origin:920px 240px;animation-delay:0.89s,4.33s"/>
+<circle class="p" cx="928" cy="240" r="2.7" style="--c:#d4b0fe;--x:-620px;--y:227px;--u:169px;--v:2px;transform-origin:928px 240px;animation-delay:0.54s,4.34s"/>
+<circle class="p" cx="936" cy="240" r="2.7" style="--c:#d5b1fe;--x:-548px;--y:-85px;--u:224px;--v:42px;transform-origin:936px 240px;animation-delay:0.61s,4.36s"/>
+<circle class="p" cx="944" cy="240" r="2.7" style="--c:#d6b2fe;--x:546px;--y:271px;--u:136px;--v:-4px;transform-origin:944px 240px;animation-delay:0.93s,4.38s"/>
+<circle class="p" cx="952" cy="240" r="2.7" style="--c:#d7b3fe;--x:444px;--y:143px;--u:303px;--v:60px;transform-origin:952px 240px;animation-delay:0.77s,4.39s"/>
+<circle class="p" cx="960" cy="240" r="2.7" style="--c:#d8b4fe;--x:526px;--y:-127px;--u:384px;--v:79px;transform-origin:960px 240px;animation-delay:0.77s,4.41s"/>
+<text class="t" x="608" y="312" text-anchor="middle">FULL-STACK DEVELOPER · BELGIUM</text>
+</svg>
